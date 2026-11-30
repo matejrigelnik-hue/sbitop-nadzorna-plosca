@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-27T18:10:20Z",
-  "lastCheckedAt": "27. 11. 2026",
-  "lastCheckedAtIso": "2026-11-27T18:10:20Z",
-  "asOfDate": "27. 11. 2026",
-  "marketDate": "2026-11-27",
+  "generatedAt": "2026-11-30T21:22:49Z",
+  "lastCheckedAt": "30. 11. 2026",
+  "lastCheckedAtIso": "2026-11-30T21:22:49Z",
+  "asOfDate": "30. 11. 2026",
+  "marketDate": "2026-11-30",
   "exchange": "Ljubljanska borza (LJSE)",
   "dataSources": {
     "financialStatements": "Revidirana letna (2016–2025) in medletna (H1 & 9M 2026) poročila izdajateljev (SEOnet / spletne strani družb, strukturirani izkazi v data/raw/companies_raw.json prek Delničar.si)",
@@ -14,23 +14,23 @@
   "indexSummary": {
     "name": "SBI TOP",
     "totalReturnName": "SBI TOP TR (Izračun: cenovni indeks + reinvestirane dividende)",
-    "value": 2915.8,
-    "totalReturnValue": 5969.33,
+    "value": 2905.02,
+    "totalReturnValue": 5948.05,
     "daxValue": 24802.78,
-    "change1YPct": 20.87,
-    "cagr10YPricePct": 15.05,
-    "cagr10YTotalReturnPct": 20.66,
+    "change1YPct": 19.3,
+    "cagr10YPricePct": 15.01,
+    "cagr10YTotalReturnPct": 20.62,
     "cagr10YDaxPct": 8.01,
     "totalWeightPct": 100.0,
-    "totalMarketCapEurBn": 20.0,
-    "totalIssuedMarketCapEurBn": 20.74,
+    "totalMarketCapEurBn": 19.96,
+    "totalIssuedMarketCapEurBn": 20.71,
     "totalNetIncomeTtmEurBn": 1.55,
     "totalAnnualDividendsEurBn": 0.85,
-    "aggregatePe": 12.87,
-    "harmonicWeightedPe": 12.47,
-    "arithmeticWeightedPe": 13.9,
-    "weightedPe": 12.87,
-    "weightedPb": 1.8,
+    "aggregatePe": 12.84,
+    "harmonicWeightedPe": 12.46,
+    "arithmeticWeightedPe": 13.85,
+    "weightedPe": 12.84,
+    "weightedPb": 1.79,
     "weightedDivYieldPct": 4.33,
     "weightedRoePct": 13.96,
     "annualHistory": [
@@ -106,8 +106,8 @@
       },
       {
         "year": 2026,
-        "sbitop": 2915.8,
-        "sbitopTr": 5969.33,
+        "sbitop": 2905.02,
+        "sbitopTr": 5948.05,
         "dax": 24802.78,
         "divYieldPct": 4.31
       }
@@ -265,9 +265,9 @@
         "ebitTtmIsEstimate": true
       },
       "current": {
-        "asOfDate": "2026-11-27",
+        "asOfDate": "2026-11-30",
         "price": 250.0,
-        "change1YPct": 22.55,
+        "change1YPct": 21.95,
         "marketCapM": 7639.03,
         "issuedMarketCapM": 8198.36,
         "effectiveMarketCapM": 7639.03,
@@ -1253,13 +1253,13 @@
             "ticker": "HIK.L",
             "name": "Hikma Pharmaceuticals Plc",
             "country": "Velika Britanija (LSE)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
             "marketCapEurBn": 0.04,
-            "pe": 12.65,
-            "forwardPe": 9.07,
+            "pe": 12.6,
+            "forwardPe": 9.03,
             "pb": 1.9,
-            "evEbitda": 5.99,
+            "evEbitda": 6.0,
             "ps": 1.0,
             "divYieldPct": 3.82,
             "roePct": 15.4,
@@ -1269,7 +1269,7 @@
             "ticker": "REC.MI",
             "name": "Recordati S.p.A.",
             "country": "Italija (Borsa Italiana)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
             "marketCapEurBn": 10.98,
             "pe": 21.02,
@@ -1285,14 +1285,14 @@
             "ticker": "SDZ.SW",
             "name": "Sandoz Group AG",
             "country": "Švica (SIX)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 37.51,
-            "pe": 67.76,
-            "forwardPe": 20.65,
-            "pb": 4.65,
-            "evEbitda": 24.58,
-            "ps": 2.94,
+            "marketCapEurBn": 38.04,
+            "pe": 68.82,
+            "forwardPe": 20.98,
+            "pb": 4.72,
+            "evEbitda": 24.51,
+            "ps": 2.98,
             "divYieldPct": 0.99,
             "roePct": 7.2,
             "ebitdaMarginPct": 13.42
@@ -1301,14 +1301,14 @@
             "ticker": "TEVA",
             "name": "Teva Pharmaceutical Ind.",
             "country": "Izrael / ZDA (NYSE)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 42.62,
-            "pe": 92.93,
-            "forwardPe": 12.76,
-            "pb": 5.84,
-            "evEbitda": 13.49,
-            "ps": 2.71,
+            "marketCapEurBn": 43.0,
+            "pe": 93.3,
+            "forwardPe": 12.81,
+            "pb": 5.87,
+            "evEbitda": 13.51,
+            "ps": 2.72,
             "divYieldPct": 0.0,
             "roePct": 6.7,
             "ebitdaMarginPct": 25.57
@@ -1317,14 +1317,14 @@
             "ticker": "ORNBV.HE",
             "name": "Orion Oyj",
             "country": "Finska (Nasdaq Helsinki)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 14.19,
-            "pe": 21.6,
-            "forwardPe": 20.02,
-            "pb": 10.15,
-            "evEbitda": 16.21,
-            "ps": 6.52,
+            "marketCapEurBn": 13.88,
+            "pe": 21.12,
+            "forwardPe": 19.57,
+            "pb": 9.92,
+            "evEbitda": 16.02,
+            "ps": 6.37,
             "divYieldPct": 1.79,
             "roePct": 54.5,
             "ebitdaMarginPct": 40.63
@@ -1333,14 +1333,14 @@
             "ticker": "CLN.WA",
             "name": "Celon Pharma S.A.",
             "country": "Poljska (GPW)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 0.19,
-            "pe": 8.56,
-            "forwardPe": 9.79,
-            "pb": 1.69,
+            "marketCapEurBn": 0.18,
+            "pe": 8.21,
+            "forwardPe": 9.39,
+            "pb": 1.62,
             "evEbitda": 52.05,
-            "ps": 3.42,
+            "ps": 3.28,
             "divYieldPct": 0.0,
             "roePct": 22.5,
             "ebitdaMarginPct": 7.18
@@ -1349,14 +1349,14 @@
             "ticker": "FAE.MC",
             "name": "Faes Farma S.A.",
             "country": "Španija (BME)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
             "marketCapEurBn": 1.54,
-            "pe": 18.33,
-            "forwardPe": 14.3,
+            "pe": 18.37,
+            "forwardPe": 14.33,
             "pb": 1.99,
-            "evEbitda": 14.98,
-            "ps": 2.09,
+            "evEbitda": 14.91,
+            "ps": 2.1,
             "divYieldPct": 2.65,
             "roePct": null,
             "ebitdaMarginPct": 16.89
@@ -1365,66 +1365,66 @@
             "ticker": "IPN.PA",
             "name": "Ipsen S.A.",
             "country": "Francija (Euronext)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 13.95,
-            "pe": 27.38,
-            "forwardPe": 11.7,
-            "pb": 2.96,
+            "marketCapEurBn": 14.16,
+            "pe": 27.8,
+            "forwardPe": 11.87,
+            "pb": 3.01,
             "evEbitda": 8.66,
-            "ps": 3.25,
+            "ps": 3.3,
             "divYieldPct": 0.99,
             "roePct": 11.4,
             "ebitdaMarginPct": 34.8
           }
         ],
         "peerAverage": {
-          "pe": 33.78,
-          "forwardPe": 14.03,
-          "pb": 4.23,
-          "evEbitda": 18.44,
-          "ps": 3.24,
+          "pe": 33.91,
+          "forwardPe": 13.99,
+          "pb": 4.21,
+          "evEbitda": 18.4,
+          "ps": 3.21,
           "divYieldPct": 2.15,
           "roePct": 20.33,
           "ebitdaMarginPct": 25.45
         },
         "peerMedian": {
-          "pe": 21.31,
-          "forwardPe": 13.34,
-          "pb": 3.81,
-          "evEbitda": 14.23,
-          "ps": 3.09,
+          "pe": 21.07,
+          "forwardPe": 13.37,
+          "pb": 3.83,
+          "evEbitda": 14.21,
+          "ps": 3.13,
           "divYieldPct": 2.22,
           "roePct": 15.4,
           "ebitdaMarginPct": 25.64
         },
         "premiumVsPeerMedianPct": {
-          "pe": -17.1,
-          "forwardPe": 32.4,
-          "pb": -19.4,
-          "evEbitda": -14.3,
-          "ps": 14.2,
+          "pe": -16.2,
+          "forwardPe": 32.1,
+          "pb": -19.8,
+          "evEbitda": -14.1,
+          "ps": 12.8,
           "divYieldPct": 64.0,
           "roePct": 13.1,
           "ebitdaMarginPct": 8.5
         },
         "premiumVsPeerAvgPct": {
-          "pe": -47.7,
-          "forwardPe": 25.9,
-          "pb": -27.4,
-          "evEbitda": -33.8,
-          "ps": 9.0,
+          "pe": -47.9,
+          "forwardPe": 26.2,
+          "pb": -27.1,
+          "evEbitda": -33.7,
+          "ps": 10.0,
           "divYieldPct": 69.3,
           "roePct": -14.3,
           "ebitdaMarginPct": 9.3
         },
         "impliedPrices": {
-          "byPeerMedianPe": 301.67,
-          "byPeerMedianPb": 310.26,
-          "byPeerMedianEvEbitda": 291.6,
-          "blendedPeerFairValue": 301.18,
-          "blendedUpsidePct": 20.5,
-          "blendedMosPct": 17.0
+          "byPeerMedianPe": 298.27,
+          "byPeerMedianPb": 311.89,
+          "byPeerMedianEvEbitda": 291.19,
+          "blendedPeerFairValue": 300.45,
+          "blendedUpsidePct": 20.2,
+          "blendedMosPct": 16.8
         }
       },
       "ivHistory": [
@@ -1593,10 +1593,6 @@
         ]
       },
       "priceHistory1Y": [
-        {
-          "date": "2025-11-28",
-          "close": 204.0
-        },
         {
           "date": "2025-12-01",
           "close": 205.0
@@ -2592,6 +2588,10 @@
         {
           "date": "2026-11-27",
           "close": 250.0
+        },
+        {
+          "date": "2026-11-30",
+          "close": 250.0
         }
       ]
     },
@@ -2749,13 +2749,13 @@
         "ebitTtmIsEstimate": true
       },
       "current": {
-        "asOfDate": "2026-11-27",
-        "price": 208.0,
-        "change1YPct": 17.51,
-        "marketCapM": 4160.0,
-        "issuedMarketCapM": 4160.0,
-        "effectiveMarketCapM": 4160.0,
-        "enterpriseValueM": 4160.0,
+        "asOfDate": "2026-11-30",
+        "price": 209.0,
+        "change1YPct": 19.09,
+        "marketCapM": 4180.0,
+        "issuedMarketCapM": 4180.0,
+        "effectiveMarketCapM": 4180.0,
+        "enterpriseValueM": 4180.0,
         "rawNetDebtM": 0.0,
         "operatingCashBufferM": 0.0,
         "netDebtM": 0.0,
@@ -2781,13 +2781,13 @@
         "bvps": 194.1,
         "dps": 13.84,
         "payoutRatioPct": 52.7,
-        "pe": 7.93,
+        "pe": 7.96,
         "peFy25": 7.04,
-        "pb": 1.07,
+        "pb": 1.08,
         "evEbitda": null,
-        "ps": 3.07,
-        "pFcf": 11.51,
-        "divYieldPct": 6.65,
+        "ps": 3.09,
+        "pFcf": 11.57,
+        "divYieldPct": 6.62,
         "roePct": 13.52,
         "roaPct": 1.62,
         "roicPct": 13.06,
@@ -2801,7 +2801,7 @@
         "netIncomeCagrPct": 16.78,
         "equityCagrPct": 10.05,
         "dpsCagrPct": 20.25,
-        "priceCagrPct": 16.33,
+        "priceCagrPct": 16.4,
         "priceCagrStartYear": 2018
       },
       "history": [
@@ -3184,7 +3184,7 @@
             "2016: ni podatka",
             "2017: ni podatka"
           ],
-          "current": 7.93,
+          "current": 7.96,
           "avg10y": 4.89,
           "median10y": 5.33,
           "min10y": 2.73,
@@ -3194,11 +3194,11 @@
           "std10y": 1.66,
           "upper1Sigma": 6.55,
           "lower1Sigma": 3.23,
-          "zScore": 1.84,
+          "zScore": 1.85,
           "percentile": 100.0,
           "rangePositionPct": 100.0,
-          "diffVsAvgPct": 62.2,
-          "diffVsMedianPct": 48.6,
+          "diffVsAvgPct": 62.8,
+          "diffVsMedianPct": 49.2,
           "series": [
             {
               "year": "2016",
@@ -3252,8 +3252,8 @@
             },
             {
               "year": "2026",
-              "value": 7.93,
-              "rawUnfiltered": 7.93
+              "value": 7.96,
+              "rawUnfiltered": 7.96
             }
           ]
         },
@@ -3261,7 +3261,7 @@
           "sampleSizeN": 8,
           "sampleNote": "N=8 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 1.07,
+          "current": 1.08,
           "avg10y": 0.68,
           "median10y": 0.7,
           "min10y": 0.43,
@@ -3271,11 +3271,11 @@
           "std10y": 0.16,
           "upper1Sigma": 0.84,
           "lower1Sigma": 0.51,
-          "zScore": 2.42,
+          "zScore": 2.48,
           "percentile": 100.0,
           "rangePositionPct": 100.0,
-          "diffVsAvgPct": 58.2,
-          "diffVsMedianPct": 51.8,
+          "diffVsAvgPct": 59.7,
+          "diffVsMedianPct": 53.2,
           "series": [
             {
               "year": "2016",
@@ -3329,7 +3329,7 @@
             },
             {
               "year": "2026",
-              "value": 1.07,
+              "value": 1.08,
               "rawUnfiltered": null
             }
           ]
@@ -3417,7 +3417,7 @@
           "sampleSizeN": 8,
           "sampleNote": "N=8 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 3.07,
+          "current": 3.09,
           "avg10y": 2.18,
           "median10y": 2.2,
           "min10y": 1.53,
@@ -3427,11 +3427,11 @@
           "std10y": 0.48,
           "upper1Sigma": 2.66,
           "lower1Sigma": 1.7,
-          "zScore": 1.85,
+          "zScore": 1.89,
           "percentile": 100.0,
           "rangePositionPct": 100.0,
-          "diffVsAvgPct": 40.6,
-          "diffVsMedianPct": 39.5,
+          "diffVsAvgPct": 41.5,
+          "diffVsMedianPct": 40.5,
           "series": [
             {
               "year": "2016",
@@ -3485,7 +3485,7 @@
             },
             {
               "year": "2026",
-              "value": 3.07,
+              "value": 3.09,
               "rawUnfiltered": null
             }
           ]
@@ -3494,7 +3494,7 @@
           "sampleSizeN": 6,
           "sampleNote": "N=6 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 11.51,
+          "current": 11.57,
           "avg10y": 2.82,
           "median10y": 1.52,
           "min10y": 0.78,
@@ -3504,11 +3504,11 @@
           "std10y": 3.59,
           "upper1Sigma": 6.41,
           "lower1Sigma": 0.0,
-          "zScore": 2.42,
+          "zScore": 2.44,
           "percentile": 100.0,
           "rangePositionPct": 100.0,
-          "diffVsAvgPct": 308.4,
-          "diffVsMedianPct": 657.2,
+          "diffVsAvgPct": 310.5,
+          "diffVsMedianPct": 661.2,
           "series": [
             {
               "year": "2016",
@@ -3562,7 +3562,7 @@
             },
             {
               "year": "2026",
-              "value": 11.51,
+              "value": 11.57,
               "rawUnfiltered": null
             }
           ]
@@ -3571,7 +3571,7 @@
           "sampleSizeN": 7,
           "sampleNote": "N=7 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 6.65,
+          "current": 6.62,
           "avg10y": 8.46,
           "median10y": 8.01,
           "min10y": 6.05,
@@ -3581,11 +3581,11 @@
           "std10y": 2.25,
           "upper1Sigma": 10.71,
           "lower1Sigma": 6.21,
-          "zScore": -0.8,
+          "zScore": -0.82,
           "percentile": 29.0,
-          "rangePositionPct": 11.0,
-          "diffVsAvgPct": -21.4,
-          "diffVsMedianPct": -17.0,
+          "rangePositionPct": 10.5,
+          "diffVsAvgPct": -21.7,
+          "diffVsMedianPct": -17.4,
           "series": [
             {
               "year": "2016",
@@ -3639,7 +3639,7 @@
             },
             {
               "year": "2026",
-              "value": 6.65,
+              "value": 6.62,
               "rawUnfiltered": null
             }
           ]
@@ -3742,14 +3742,14 @@
             "ticker": "EBS.VI",
             "name": "Erste Group Bank AG",
             "country": "Avstrija (WBAG)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 42.33,
-            "pe": 11.5,
-            "forwardPe": 9.56,
-            "pb": 1.69,
+            "marketCapEurBn": 42.8,
+            "pe": 11.62,
+            "forwardPe": 9.66,
+            "pb": 1.71,
             "evEbitda": null,
-            "ps": 2.98,
+            "ps": 3.01,
             "divYieldPct": 0.69,
             "roePct": 14.0,
             "ebitdaMarginPct": null
@@ -3758,14 +3758,14 @@
             "ticker": "OTP.BD",
             "name": "OTP Bank Nyrt.",
             "country": "Madžarska (BÉT)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 27.2,
-            "pe": 8.6,
-            "forwardPe": 11.43,
-            "pb": 1.71,
+            "marketCapEurBn": 27.08,
+            "pe": 8.56,
+            "forwardPe": 11.37,
+            "pb": 1.77,
             "evEbitda": null,
-            "ps": 3.37,
+            "ps": 3.35,
             "divYieldPct": 2.94,
             "roePct": 20.0,
             "ebitdaMarginPct": null
@@ -3774,11 +3774,11 @@
             "ticker": "RBI.VI",
             "name": "Raiffeisen Bank Int. AG",
             "country": "Avstrija (WBAG)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 19.16,
-            "pe": 9.77,
-            "forwardPe": 8.77,
+            "marketCapEurBn": 19.18,
+            "pe": 9.78,
+            "forwardPe": 8.78,
             "pb": 0.94,
             "evEbitda": null,
             "ps": 2.15,
@@ -3790,12 +3790,12 @@
             "ticker": "TLV.RO",
             "name": "Banca Transilvania S.A.",
             "country": "Romunija (BVB)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
             "marketCapEurBn": 8.49,
-            "pe": 9.05,
+            "pe": 9.73,
             "forwardPe": 9.92,
-            "pb": 1.86,
+            "pb": 2.02,
             "evEbitda": null,
             "ps": 3.78,
             "divYieldPct": 3.04,
@@ -3806,14 +3806,14 @@
             "ticker": "UCG.MI",
             "name": "UniCredit S.p.A.",
             "country": "Italija (Borsa Italiana)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 115.37,
-            "pe": 10.24,
-            "forwardPe": 8.71,
-            "pb": 1.55,
+            "marketCapEurBn": 114.23,
+            "pe": 9.91,
+            "forwardPe": 8.62,
+            "pb": 1.54,
             "evEbitda": null,
-            "ps": 4.5,
+            "ps": 4.46,
             "divYieldPct": 7.67,
             "roePct": 16.1,
             "ebitdaMarginPct": null
@@ -3822,14 +3822,14 @@
             "ticker": "PKO.WA",
             "name": "PKO Bank Polski S.A.",
             "country": "Poljska (GPW)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 30.92,
-            "pe": 12.61,
-            "forwardPe": 12.74,
-            "pb": 2.42,
+            "marketCapEurBn": 31.44,
+            "pe": 12.81,
+            "forwardPe": 12.94,
+            "pb": 2.45,
             "evEbitda": null,
-            "ps": 4.69,
+            "ps": 4.77,
             "divYieldPct": 5.61,
             "roePct": 19.9,
             "ebitdaMarginPct": null
@@ -3838,14 +3838,14 @@
             "ticker": "PEO.WA",
             "name": "Bank Pekao S.A.",
             "country": "Poljska (GPW)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 14.58,
-            "pe": 10.7,
-            "forwardPe": 10.68,
-            "pb": 1.94,
+            "marketCapEurBn": 14.65,
+            "pe": 10.73,
+            "forwardPe": 10.72,
+            "pb": 1.95,
             "evEbitda": null,
-            "ps": 4.01,
+            "ps": 4.02,
             "divYieldPct": 8.0,
             "roePct": 18.2,
             "ebitdaMarginPct": null
@@ -3854,64 +3854,64 @@
             "ticker": "KOMB.PR",
             "name": "Komerční banka, a.s.",
             "country": "Češka (PSE)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 188.67,
-            "pe": 5.32,
-            "forwardPe": 12.1,
-            "pb": 1.54,
+            "marketCapEurBn": 193.39,
+            "pe": 5.45,
+            "forwardPe": 12.41,
+            "pb": 1.58,
             "evEbitda": null,
-            "ps": 5.01,
+            "ps": 5.13,
             "divYieldPct": 9.7,
             "roePct": 14.3,
             "ebitdaMarginPct": null
           }
         ],
         "peerAverage": {
-          "pe": 9.72,
-          "forwardPe": 10.49,
-          "pb": 1.71,
+          "pe": 9.82,
+          "forwardPe": 10.55,
+          "pb": 1.75,
           "evEbitda": null,
-          "ps": 3.81,
+          "ps": 3.83,
           "divYieldPct": 5.05,
           "roePct": 17.0,
           "ebitdaMarginPct": null
         },
         "peerMedian": {
-          "pe": 10.0,
-          "forwardPe": 10.3,
-          "pb": 1.7,
+          "pe": 9.84,
+          "forwardPe": 10.32,
+          "pb": 1.74,
           "evEbitda": null,
-          "ps": 3.89,
+          "ps": 3.9,
           "divYieldPct": 4.33,
           "roePct": 17.15,
           "ebitdaMarginPct": null
         },
         "premiumVsPeerMedianPct": {
-          "pe": -20.7,
-          "forwardPe": -23.0,
-          "pb": -37.1,
+          "pe": -19.1,
+          "forwardPe": -22.9,
+          "pb": -37.9,
           "evEbitda": null,
-          "ps": -21.1,
-          "divYieldPct": 53.6,
+          "ps": -20.8,
+          "divYieldPct": 52.9,
           "roePct": -21.2,
           "ebitdaMarginPct": null
         },
         "premiumVsPeerAvgPct": {
-          "pe": -18.4,
-          "forwardPe": -24.4,
-          "pb": -37.4,
+          "pe": -18.9,
+          "forwardPe": -24.5,
+          "pb": -38.3,
           "evEbitda": null,
-          "ps": -19.4,
-          "divYieldPct": 31.7,
+          "ps": -19.3,
+          "divYieldPct": 31.1,
           "roePct": -20.5,
           "ebitdaMarginPct": null
         },
         "impliedPrices": {
-          "byPeerMedianPe": 262.3,
-          "byPeerMedianPb": 330.47,
-          "blendedPeerFairValue": 296.38,
-          "blendedUpsidePct": 42.5,
+          "byPeerMedianPe": 258.36,
+          "byPeerMedianPb": 336.72,
+          "blendedPeerFairValue": 297.54,
+          "blendedUpsidePct": 42.4,
           "blendedMosPct": 29.8
         }
       },
@@ -3942,7 +3942,7 @@
         },
         {
           "period": "9M 2026 TTM",
-          "sharePrice": 208.0,
+          "sharePrice": 209.0,
           "intrinsicValueScale": 1.0,
           "isIllustrative": false
         }
@@ -4065,10 +4065,6 @@
         ]
       },
       "priceHistory1Y": [
-        {
-          "date": "2025-11-28",
-          "close": 177.0
-        },
         {
           "date": "2025-12-01",
           "close": 175.5
@@ -5064,6 +5060,10 @@
         {
           "date": "2026-11-27",
           "close": 208.0
+        },
+        {
+          "date": "2026-11-30",
+          "close": 209.0
         }
       ]
     },
@@ -5218,13 +5218,13 @@
         "ebitTtmIsEstimate": true
       },
       "current": {
-        "asOfDate": "2026-11-27",
-        "price": 53.0,
-        "change1YPct": 12.77,
-        "marketCapM": 2179.62,
-        "issuedMarketCapM": 2211.48,
-        "effectiveMarketCapM": 2179.62,
-        "enterpriseValueM": 2648.75,
+        "asOfDate": "2026-11-30",
+        "price": 52.8,
+        "change1YPct": 12.34,
+        "marketCapM": 2171.39,
+        "issuedMarketCapM": 2203.13,
+        "effectiveMarketCapM": 2171.39,
+        "enterpriseValueM": 2640.52,
         "rawNetDebtM": 412.04,
         "operatingCashBufferM": 57.09,
         "netDebtM": 469.13,
@@ -5250,13 +5250,13 @@
         "bvps": 25.82,
         "dps": 2.5,
         "payoutRatioPct": 71.0,
-        "pe": 15.06,
+        "pe": 15.0,
         "peFy25": 12.2,
-        "pb": 2.05,
-        "evEbitda": 8.8,
+        "pb": 2.04,
+        "evEbitda": 8.77,
         "ps": 0.31,
-        "pFcf": 20.67,
-        "divYieldPct": 4.72,
+        "pFcf": 20.6,
+        "divYieldPct": 4.73,
         "roePct": 13.62,
         "roaPct": 5.09,
         "roicPct": 12.63,
@@ -5270,7 +5270,7 @@
         "netIncomeCagrPct": 7.32,
         "equityCagrPct": 6.11,
         "dpsCagrPct": 14.78,
-        "priceCagrPct": 12.55,
+        "priceCagrPct": 12.51,
         "priceCagrStartYear": 2016
       },
       "history": [
@@ -5652,7 +5652,7 @@
           "excludedOutliers": [
             "2022: neg. izid"
           ],
-          "current": 15.06,
+          "current": 15.0,
           "avg10y": 8.67,
           "median10y": 8.87,
           "min10y": 6.95,
@@ -5662,11 +5662,11 @@
           "std10y": 1.61,
           "upper1Sigma": 10.28,
           "lower1Sigma": 7.06,
-          "zScore": 3.97,
+          "zScore": 3.94,
           "percentile": 100.0,
           "rangePositionPct": 100.0,
-          "diffVsAvgPct": 73.7,
-          "diffVsMedianPct": 69.8,
+          "diffVsAvgPct": 73.0,
+          "diffVsMedianPct": 69.1,
           "series": [
             {
               "year": "2016",
@@ -5720,8 +5720,8 @@
             },
             {
               "year": "2026",
-              "value": 15.06,
-              "rawUnfiltered": 15.06
+              "value": 15.0,
+              "rawUnfiltered": 15.0
             }
           ]
         },
@@ -5729,7 +5729,7 @@
           "sampleSizeN": 10,
           "sampleNote": "N=10 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 2.05,
+          "current": 2.04,
           "avg10y": 1.13,
           "median10y": 1.03,
           "min10y": 0.81,
@@ -5739,11 +5739,11 @@
           "std10y": 0.35,
           "upper1Sigma": 1.48,
           "lower1Sigma": 0.77,
-          "zScore": 2.63,
+          "zScore": 2.6,
           "percentile": 100.0,
           "rangePositionPct": 100.0,
-          "diffVsAvgPct": 82.1,
-          "diffVsMedianPct": 99.0,
+          "diffVsAvgPct": 81.2,
+          "diffVsMedianPct": 98.1,
           "series": [
             {
               "year": "2016",
@@ -5797,7 +5797,7 @@
             },
             {
               "year": "2026",
-              "value": 2.05,
+              "value": 2.04,
               "rawUnfiltered": null
             }
           ]
@@ -5806,7 +5806,7 @@
           "sampleSizeN": 10,
           "sampleNote": "N=10 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 8.8,
+          "current": 8.77,
           "avg10y": 5.92,
           "median10y": 5.26,
           "min10y": 3.82,
@@ -5816,11 +5816,11 @@
           "std10y": 2.35,
           "upper1Sigma": 8.26,
           "lower1Sigma": 3.57,
-          "zScore": 1.23,
+          "zScore": 1.22,
           "percentile": 90.0,
-          "rangePositionPct": 62.0,
-          "diffVsAvgPct": 48.7,
-          "diffVsMedianPct": 67.3,
+          "rangePositionPct": 61.6,
+          "diffVsAvgPct": 48.2,
+          "diffVsMedianPct": 66.7,
           "series": [
             {
               "year": "2016",
@@ -5874,7 +5874,7 @@
             },
             {
               "year": "2026",
-              "value": 8.8,
+              "value": 8.77,
               "rawUnfiltered": null
             }
           ]
@@ -5960,7 +5960,7 @@
           "sampleSizeN": 10,
           "sampleNote": "N=10 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 20.67,
+          "current": 20.6,
           "avg10y": 14.95,
           "median10y": 12.54,
           "min10y": 6.54,
@@ -5972,9 +5972,9 @@
           "lower1Sigma": 5.79,
           "zScore": 0.62,
           "percentile": 90.0,
-          "rangePositionPct": 44.0,
-          "diffVsAvgPct": 38.3,
-          "diffVsMedianPct": 64.8,
+          "rangePositionPct": 43.8,
+          "diffVsAvgPct": 37.8,
+          "diffVsMedianPct": 64.2,
           "series": [
             {
               "year": "2016",
@@ -6028,7 +6028,7 @@
             },
             {
               "year": "2026",
-              "value": 20.67,
+              "value": 20.6,
               "rawUnfiltered": null
             }
           ]
@@ -6037,7 +6037,7 @@
           "sampleSizeN": 10,
           "sampleNote": "N=10 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 4.72,
+          "current": 4.73,
           "avg10y": 5.27,
           "median10y": 4.98,
           "min10y": 3.88,
@@ -6047,11 +6047,11 @@
           "std10y": 1.29,
           "upper1Sigma": 6.55,
           "lower1Sigma": 3.98,
-          "zScore": -0.43,
+          "zScore": -0.42,
           "percentile": 40.0,
-          "rangePositionPct": 23.2,
-          "diffVsAvgPct": -10.4,
-          "diffVsMedianPct": -5.2,
+          "rangePositionPct": 23.5,
+          "diffVsAvgPct": -10.2,
+          "diffVsMedianPct": -5.0,
           "series": [
             {
               "year": "2016",
@@ -6105,7 +6105,7 @@
             },
             {
               "year": "2026",
-              "value": 4.72,
+              "value": 4.73,
               "rawUnfiltered": null
             }
           ]
@@ -6208,13 +6208,13 @@
             "ticker": "MOL.BD",
             "name": "MOL Hungarian Oil & Gas",
             "country": "Madžarska (BÉT)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 9.74,
-            "pe": 8.72,
-            "forwardPe": 7.99,
+            "marketCapEurBn": 9.71,
+            "pe": 8.46,
+            "forwardPe": 7.96,
             "pb": 0.65,
-            "evEbitda": 2.52,
+            "evEbitda": 2.57,
             "ps": 0.36,
             "divYieldPct": 4.19,
             "roePct": 12.9,
@@ -6224,13 +6224,13 @@
             "ticker": "PKN.WA",
             "name": "ORLEN S.A.",
             "country": "Poljska (GPW)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 31.71,
-            "pe": 5.79,
-            "forwardPe": 10.8,
-            "pb": 0.96,
-            "evEbitda": 2.61,
+            "marketCapEurBn": 31.63,
+            "pe": 5.77,
+            "forwardPe": 10.76,
+            "pb": 0.95,
+            "evEbitda": 2.66,
             "ps": 0.46,
             "divYieldPct": 6.6,
             "roePct": 10.9,
@@ -6240,14 +6240,14 @@
             "ticker": "OMV.VI",
             "name": "OMV AG",
             "country": "Avstrija (WBAG)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 22.15,
-            "pe": 10.3,
-            "forwardPe": 7.44,
-            "pb": 1.37,
-            "evEbitda": 4.49,
-            "ps": 0.78,
+            "marketCapEurBn": 22.45,
+            "pe": 10.77,
+            "forwardPe": 7.55,
+            "pb": 1.39,
+            "evEbitda": 4.53,
+            "ps": 0.8,
             "divYieldPct": 4.57,
             "roePct": 11.4,
             "ebitdaMarginPct": 23.8
@@ -6256,13 +6256,13 @@
             "ticker": "SNP.RO",
             "name": "OMV Petrom S.A.",
             "country": "Romunija (BVB)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 14.94,
+            "marketCapEurBn": 14.95,
             "pe": 21.35,
             "forwardPe": 16.01,
             "pb": 2.06,
-            "evEbitda": 8.71,
+            "evEbitda": 8.72,
             "ps": 1.88,
             "divYieldPct": 3.56,
             "roePct": 9.4,
@@ -6272,14 +6272,14 @@
             "ticker": "ELPE.AT",
             "name": "HELLENiQ ENERGY Holdings",
             "country": "Grčija (ATHEX)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 4.95,
-            "pe": 2.97,
-            "forwardPe": 5.82,
-            "pb": 1.19,
-            "evEbitda": 2.65,
-            "ps": 0.32,
+            "marketCapEurBn": 5.07,
+            "pe": 3.04,
+            "forwardPe": 5.95,
+            "pb": 1.21,
+            "evEbitda": 2.68,
+            "ps": 0.33,
             "divYieldPct": 4.73,
             "roePct": 48.4,
             "ebitdaMarginPct": 16.67
@@ -6288,14 +6288,14 @@
             "ticker": "MOH.AT",
             "name": "Motor Oil (Hellas) S.A.",
             "country": "Grčija (ATHEX)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 5.81,
-            "pe": 3.67,
-            "forwardPe": 5.58,
-            "pb": 1.24,
-            "evEbitda": 3.09,
-            "ps": 0.39,
+            "marketCapEurBn": 6.08,
+            "pe": 3.85,
+            "forwardPe": 5.84,
+            "pb": 1.3,
+            "evEbitda": 3.06,
+            "ps": 0.41,
             "divYieldPct": 3.0,
             "roePct": 40.0,
             "ebitdaMarginPct": 10.49
@@ -6304,14 +6304,14 @@
             "ticker": "REP.MC",
             "name": "Repsol S.A.",
             "country": "Španija (BME)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 29.29,
-            "pe": 4.94,
-            "forwardPe": 5.84,
-            "pb": 1.2,
-            "evEbitda": 3.38,
-            "ps": 0.48,
+            "marketCapEurBn": 30.06,
+            "pe": 5.07,
+            "forwardPe": 5.93,
+            "pb": 1.23,
+            "evEbitda": 3.48,
+            "ps": 0.49,
             "divYieldPct": 3.69,
             "roePct": 21.1,
             "ebitdaMarginPct": 17.48
@@ -6320,66 +6320,66 @@
             "ticker": "GALP.LS",
             "name": "Galp Energia SGPS",
             "country": "Portugalska (Euronext)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 13.09,
-            "pe": 12.84,
-            "forwardPe": 7.78,
-            "pb": 2.8,
-            "evEbitda": 4.09,
-            "ps": 0.54,
+            "marketCapEurBn": 13.41,
+            "pe": 13.16,
+            "forwardPe": 7.88,
+            "pb": 2.86,
+            "evEbitda": 4.12,
+            "ps": 0.56,
             "divYieldPct": 3.74,
             "roePct": 24.6,
             "ebitdaMarginPct": 16.51
           }
         ],
         "peerAverage": {
-          "pe": 8.82,
-          "forwardPe": 8.41,
-          "pb": 1.43,
-          "evEbitda": 3.94,
-          "ps": 0.65,
+          "pe": 8.93,
+          "forwardPe": 8.48,
+          "pb": 1.46,
+          "evEbitda": 3.98,
+          "ps": 0.66,
           "divYieldPct": 4.26,
           "roePct": 22.34,
           "ebitdaMarginPct": 17.14
         },
         "peerMedian": {
-          "pe": 7.26,
-          "forwardPe": 7.61,
-          "pb": 1.22,
-          "evEbitda": 3.23,
+          "pe": 7.12,
+          "forwardPe": 7.71,
+          "pb": 1.27,
+          "evEbitda": 3.27,
           "ps": 0.47,
           "divYieldPct": 3.97,
           "roePct": 17.0,
           "ebitdaMarginPct": 17.08
         },
         "premiumVsPeerMedianPct": {
-          "pe": 107.4,
-          "forwardPe": 97.9,
-          "pb": 68.0,
-          "evEbitda": 172.4,
+          "pe": 110.7,
+          "forwardPe": 94.6,
+          "pb": 60.6,
+          "evEbitda": 168.2,
           "ps": -34.0,
-          "divYieldPct": 18.9,
+          "divYieldPct": 19.1,
           "roePct": -19.9,
           "ebitdaMarginPct": -74.6
         },
         "premiumVsPeerAvgPct": {
-          "pe": 70.7,
-          "forwardPe": 79.1,
-          "pb": 43.4,
-          "evEbitda": 123.4,
-          "ps": -52.3,
-          "divYieldPct": 10.8,
+          "pe": 68.0,
+          "forwardPe": 76.9,
+          "pb": 39.7,
+          "evEbitda": 120.4,
+          "ps": -53.0,
+          "divYieldPct": 11.0,
           "roePct": -39.0,
           "ebitdaMarginPct": -74.7
         },
         "impliedPrices": {
-          "byPeerMedianPe": 25.55,
-          "byPeerMedianPb": 31.54,
-          "byPeerMedianEvEbitda": 19.45,
-          "blendedPeerFairValue": 25.51,
-          "blendedUpsidePct": -51.9,
-          "blendedMosPct": -107.8
+          "byPeerMedianPe": 25.06,
+          "byPeerMedianPb": 32.87,
+          "byPeerMedianEvEbitda": 19.69,
+          "blendedPeerFairValue": 25.87,
+          "blendedUpsidePct": -51.0,
+          "blendedMosPct": -104.1
         }
       },
       "ivHistory": [
@@ -6409,7 +6409,7 @@
         },
         {
           "period": "9M 2026 TTM",
-          "sharePrice": 53.0,
+          "sharePrice": 52.8,
           "intrinsicValueScale": 1.0,
           "isIllustrative": false
         }
@@ -6710,10 +6710,6 @@
         ]
       },
       "priceHistory1Y": [
-        {
-          "date": "2025-11-28",
-          "close": 47.0
-        },
         {
           "date": "2025-12-01",
           "close": 47.0
@@ -7709,6 +7705,10 @@
         {
           "date": "2026-11-27",
           "close": 53.0
+        },
+        {
+          "date": "2026-11-30",
+          "close": 52.8
         }
       ]
     },
@@ -7865,13 +7865,13 @@
         "ebitTtmIsEstimate": false
       },
       "current": {
-        "asOfDate": "2026-11-27",
-        "price": 68.2,
-        "change1YPct": 22.22,
-        "marketCapM": 1550.54,
-        "issuedMarketCapM": 1550.54,
-        "effectiveMarketCapM": 1550.54,
-        "enterpriseValueM": 1550.54,
+        "asOfDate": "2026-11-30",
+        "price": 68.4,
+        "change1YPct": 20.85,
+        "marketCapM": 1555.08,
+        "issuedMarketCapM": 1555.08,
+        "effectiveMarketCapM": 1555.08,
+        "enterpriseValueM": 1555.08,
         "rawNetDebtM": 0.0,
         "operatingCashBufferM": 0.0,
         "netDebtM": 0.0,
@@ -7897,13 +7897,13 @@
         "bvps": 48.41,
         "dps": 3.0,
         "payoutRatioPct": 49.7,
-        "pe": 11.29,
+        "pe": 11.32,
         "peFy25": 9.85,
         "pb": 1.41,
         "evEbitda": null,
-        "ps": 0.94,
-        "pFcf": 13.16,
-        "divYieldPct": 4.4,
+        "ps": 0.95,
+        "pFcf": 13.2,
+        "divYieldPct": 4.39,
         "roePct": 12.47,
         "roaPct": 2.4,
         "roicPct": 13.24,
@@ -7917,7 +7917,7 @@
         "netIncomeCagrPct": 5.38,
         "equityCagrPct": 4.09,
         "dpsCagrPct": 1.84,
-        "priceCagrPct": 11.39,
+        "priceCagrPct": 11.42,
         "priceCagrStartYear": 2016
       },
       "history": [
@@ -8300,7 +8300,7 @@
             "2022: neg. izid",
             "2023: 48.2x (izločen osamelec >38x)"
           ],
-          "current": 11.29,
+          "current": 11.32,
           "avg10y": 8.36,
           "median10y": 8.77,
           "min10y": 6.41,
@@ -8310,11 +8310,11 @@
           "std10y": 1.26,
           "upper1Sigma": 9.62,
           "lower1Sigma": 7.1,
-          "zScore": 2.32,
+          "zScore": 2.35,
           "percentile": 100.0,
           "rangePositionPct": 100.0,
-          "diffVsAvgPct": 35.1,
-          "diffVsMedianPct": 28.8,
+          "diffVsAvgPct": 35.4,
+          "diffVsMedianPct": 29.2,
           "series": [
             {
               "year": "2016",
@@ -8368,8 +8368,8 @@
             },
             {
               "year": "2026",
-              "value": 11.29,
-              "rawUnfiltered": 11.29
+              "value": 11.32,
+              "rawUnfiltered": 11.32
             }
           ]
         },
@@ -8533,7 +8533,7 @@
           "sampleSizeN": 10,
           "sampleNote": "N=10 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 0.94,
+          "current": 0.95,
           "avg10y": 0.66,
           "median10y": 0.65,
           "min10y": 0.55,
@@ -8543,11 +8543,11 @@
           "std10y": 0.08,
           "upper1Sigma": 0.74,
           "lower1Sigma": 0.57,
-          "zScore": 3.5,
+          "zScore": 3.62,
           "percentile": 100.0,
           "rangePositionPct": 100.0,
-          "diffVsAvgPct": 43.5,
-          "diffVsMedianPct": 45.7,
+          "diffVsAvgPct": 45.0,
+          "diffVsMedianPct": 47.3,
           "series": [
             {
               "year": "2016",
@@ -8601,7 +8601,7 @@
             },
             {
               "year": "2026",
-              "value": 0.94,
+              "value": 0.95,
               "rawUnfiltered": null
             }
           ]
@@ -8610,7 +8610,7 @@
           "sampleSizeN": 9,
           "sampleNote": "N=9 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 13.16,
+          "current": 13.2,
           "avg10y": 13.68,
           "median10y": 10.52,
           "min10y": 5.0,
@@ -8622,9 +8622,9 @@
           "lower1Sigma": 5.37,
           "zScore": -0.06,
           "percentile": 56.0,
-          "rangePositionPct": 32.9,
-          "diffVsAvgPct": -3.8,
-          "diffVsMedianPct": 25.1,
+          "rangePositionPct": 33.0,
+          "diffVsAvgPct": -3.5,
+          "diffVsMedianPct": 25.5,
           "series": [
             {
               "year": "2016",
@@ -8678,7 +8678,7 @@
             },
             {
               "year": "2026",
-              "value": 13.16,
+              "value": 13.2,
               "rawUnfiltered": null
             }
           ]
@@ -8687,7 +8687,7 @@
           "sampleSizeN": 9,
           "sampleNote": "N=9 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 4.4,
+          "current": 4.39,
           "avg10y": 7.42,
           "median10y": 7.51,
           "min10y": 4.32,
@@ -8699,9 +8699,9 @@
           "lower1Sigma": 4.94,
           "zScore": -1.22,
           "percentile": 11.0,
-          "rangePositionPct": 1.2,
-          "diffVsAvgPct": -40.7,
-          "diffVsMedianPct": -41.4,
+          "rangePositionPct": 1.1,
+          "diffVsAvgPct": -40.8,
+          "diffVsMedianPct": -41.5,
           "series": [
             {
               "year": "2016",
@@ -8755,7 +8755,7 @@
             },
             {
               "year": "2026",
-              "value": 4.4,
+              "value": 4.39,
               "rawUnfiltered": null
             }
           ]
@@ -8858,14 +8858,14 @@
             "ticker": "PZU.WA",
             "name": "PZU Group S.A.",
             "country": "Poljska (GPW)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 13.3,
-            "pe": 10.02,
-            "forwardPe": 10.94,
+            "marketCapEurBn": 13.36,
+            "pe": 10.04,
+            "forwardPe": 10.97,
             "pb": 1.67,
             "evEbitda": null,
-            "ps": 0.95,
+            "ps": 0.96,
             "divYieldPct": 6.51,
             "roePct": 17.3,
             "ebitdaMarginPct": 38.95
@@ -8874,14 +8874,14 @@
             "ticker": "VIG.VI",
             "name": "Vienna Insurance Group AG",
             "country": "Avstrija (WBAG)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 9.31,
-            "pe": 6.63,
-            "forwardPe": 8.95,
-            "pb": 1.28,
+            "marketCapEurBn": 10.05,
+            "pe": 7.28,
+            "forwardPe": 9.68,
+            "pb": 1.41,
             "evEbitda": null,
-            "ps": 0.65,
+            "ps": 0.7,
             "divYieldPct": 2.35,
             "roePct": 12.9,
             "ebitdaMarginPct": 13.02
@@ -8890,14 +8890,14 @@
             "ticker": "UQA.VI",
             "name": "UNIQA Insurance Group AG",
             "country": "Avstrija (WBAG)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 5.83,
-            "pe": 13.0,
-            "forwardPe": 11.55,
-            "pb": 1.78,
+            "marketCapEurBn": 6.09,
+            "pe": 13.59,
+            "forwardPe": 12.07,
+            "pb": 1.99,
             "evEbitda": null,
-            "ps": 0.72,
+            "ps": 0.76,
             "divYieldPct": 3.9,
             "roePct": 14.2,
             "ebitdaMarginPct": 6.63
@@ -8906,12 +8906,12 @@
             "ticker": "G.MI",
             "name": "Assicurazioni Generali S.p.A.",
             "country": "Italija (Borsa Italiana)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 66.3,
-            "pe": 14.68,
-            "forwardPe": 12.81,
-            "pb": 2.08,
+            "marketCapEurBn": 66.44,
+            "pe": 15.01,
+            "forwardPe": 12.85,
+            "pb": 2.09,
             "evEbitda": null,
             "ps": 1.12,
             "divYieldPct": 3.78,
@@ -8922,14 +8922,14 @@
             "ticker": "ALV.DE",
             "name": "Allianz SE",
             "country": "Nemčija (XETRA)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 173.31,
-            "pe": 15.18,
-            "forwardPe": 13.76,
-            "pb": 2.86,
+            "marketCapEurBn": 174.58,
+            "pe": 15.29,
+            "forwardPe": 13.86,
+            "pb": 2.88,
             "evEbitda": null,
-            "ps": 1.45,
+            "ps": 1.46,
             "divYieldPct": 3.78,
             "roePct": 19.4,
             "ebitdaMarginPct": 16.7
@@ -8938,14 +8938,14 @@
             "ticker": "UNI.MI",
             "name": "Unipol Gruppo S.p.A.",
             "country": "Italija (Borsa Italiana)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 18.9,
-            "pe": 11.05,
-            "forwardPe": 12.16,
-            "pb": 1.83,
+            "marketCapEurBn": 19.01,
+            "pe": 11.11,
+            "forwardPe": 12.22,
+            "pb": 1.84,
             "evEbitda": null,
-            "ps": 1.62,
+            "ps": 1.63,
             "divYieldPct": 4.44,
             "roePct": null,
             "ebitdaMarginPct": 28.7
@@ -8954,11 +8954,11 @@
             "ticker": "MAP.MC",
             "name": "Mapfre S.A.",
             "country": "Španija (BME)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 12.44,
-            "pe": 10.67,
-            "forwardPe": 9.59,
+            "marketCapEurBn": 12.5,
+            "pe": 10.72,
+            "forwardPe": 9.64,
             "pb": 1.32,
             "evEbitda": null,
             "ps": 0.4,
@@ -8970,33 +8970,33 @@
             "ticker": "NN.AS",
             "name": "NN Group N.V.",
             "country": "Nizozemska (Euronext)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 20.54,
-            "pe": 11.73,
-            "forwardPe": 8.91,
+            "marketCapEurBn": 20.62,
+            "pe": 11.78,
+            "forwardPe": 8.94,
             "pb": 0.99,
             "evEbitda": null,
-            "ps": 1.46,
+            "ps": 1.47,
             "divYieldPct": 5.26,
             "roePct": 8.8,
             "ebitdaMarginPct": 35.84
           }
         ],
         "peerAverage": {
-          "pe": 11.62,
-          "forwardPe": 11.08,
-          "pb": 1.73,
+          "pe": 11.85,
+          "forwardPe": 11.28,
+          "pb": 1.77,
           "evEbitda": null,
-          "ps": 1.05,
+          "ps": 1.06,
           "divYieldPct": 4.3,
           "roePct": 15.16,
           "ebitdaMarginPct": 20.73
         },
         "peerMedian": {
-          "pe": 11.39,
-          "forwardPe": 11.25,
-          "pb": 1.73,
+          "pe": 11.45,
+          "forwardPe": 11.52,
+          "pb": 1.75,
           "evEbitda": null,
           "ps": 1.04,
           "divYieldPct": 4.16,
@@ -9004,31 +9004,31 @@
           "ebitdaMarginPct": 15.16
         },
         "premiumVsPeerMedianPct": {
-          "pe": -0.9,
-          "forwardPe": 0.4,
-          "pb": -18.5,
+          "pe": -1.1,
+          "forwardPe": -1.7,
+          "pb": -19.4,
           "evEbitda": null,
-          "ps": -9.6,
-          "divYieldPct": 5.8,
+          "ps": -8.7,
+          "divYieldPct": 5.5,
           "roePct": -17.4,
           "ebitdaMarginPct": null
         },
         "premiumVsPeerAvgPct": {
-          "pe": -2.8,
-          "forwardPe": 1.9,
-          "pb": -18.5,
+          "pe": -4.5,
+          "forwardPe": 0.4,
+          "pb": -20.3,
           "evEbitda": null,
-          "ps": -10.5,
-          "divYieldPct": 2.3,
+          "ps": -10.4,
+          "divYieldPct": 2.1,
           "roePct": -17.7,
           "ebitdaMarginPct": null
         },
         "impliedPrices": {
-          "byPeerMedianPe": 68.8,
-          "byPeerMedianPb": 83.68,
-          "blendedPeerFairValue": 76.24,
-          "blendedUpsidePct": 11.8,
-          "blendedMosPct": 10.5
+          "byPeerMedianPe": 69.19,
+          "byPeerMedianPb": 84.89,
+          "blendedPeerFairValue": 77.04,
+          "blendedUpsidePct": 12.6,
+          "blendedMosPct": 11.2
         }
       },
       "ivHistory": [
@@ -9058,7 +9058,7 @@
         },
         {
           "period": "9M 2026 TTM",
-          "sharePrice": 68.2,
+          "sharePrice": 68.4,
           "intrinsicValueScale": 1.0,
           "isIllustrative": false
         }
@@ -9295,10 +9295,6 @@
         ]
       },
       "priceHistory1Y": [
-        {
-          "date": "2025-11-28",
-          "close": 55.8
-        },
         {
           "date": "2025-12-01",
           "close": 56.6
@@ -10294,6 +10290,10 @@
         {
           "date": "2026-11-27",
           "close": 68.2
+        },
+        {
+          "date": "2026-11-30",
+          "close": 68.4
         }
       ]
     },
@@ -10452,13 +10452,13 @@
         "ebitTtmIsEstimate": true
       },
       "current": {
-        "asOfDate": "2026-11-27",
-        "price": 108.5,
-        "change1YPct": 60.74,
-        "marketCapM": 1519.0,
-        "issuedMarketCapM": 1519.0,
-        "effectiveMarketCapM": 1519.0,
-        "enterpriseValueM": 1508.39,
+        "asOfDate": "2026-11-30",
+        "price": 108.0,
+        "change1YPct": 57.66,
+        "marketCapM": 1512.0,
+        "issuedMarketCapM": 1512.0,
+        "effectiveMarketCapM": 1512.0,
+        "enterpriseValueM": 1501.39,
         "rawNetDebtM": -18.76,
         "operatingCashBufferM": 8.15,
         "netDebtM": -10.61,
@@ -10484,13 +10484,13 @@
         "bvps": 49.61,
         "dps": 2.3,
         "payoutRatioPct": 36.3,
-        "pe": 17.11,
+        "pe": 17.03,
         "peFy25": 12.37,
-        "pb": 2.19,
-        "evEbitda": 11.06,
-        "ps": 3.73,
-        "pFcf": 52.49,
-        "divYieldPct": 2.12,
+        "pb": 2.18,
+        "evEbitda": 11.01,
+        "ps": 3.71,
+        "pFcf": 52.25,
+        "divYieldPct": 2.13,
         "roePct": 12.77,
         "roaPct": 9.19,
         "roicPct": 11.98,
@@ -10504,7 +10504,7 @@
         "netIncomeCagrPct": 7.36,
         "equityCagrPct": 7.86,
         "dpsCagrPct": 7.37,
-        "priceCagrPct": 15.81,
+        "priceCagrPct": 15.76,
         "priceCagrStartYear": 2016
       },
       "history": [
@@ -10884,7 +10884,7 @@
           "sampleSizeN": 10,
           "sampleNote": "N=10 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 17.11,
+          "current": 17.03,
           "avg10y": 8.71,
           "median10y": 8.02,
           "min10y": 4.68,
@@ -10894,11 +10894,11 @@
           "std10y": 2.48,
           "upper1Sigma": 11.19,
           "lower1Sigma": 6.23,
-          "zScore": 3.39,
+          "zScore": 3.36,
           "percentile": 100.0,
           "rangePositionPct": 100.0,
-          "diffVsAvgPct": 96.5,
-          "diffVsMedianPct": 113.3,
+          "diffVsAvgPct": 95.6,
+          "diffVsMedianPct": 112.3,
           "series": [
             {
               "year": "2016",
@@ -10952,8 +10952,8 @@
             },
             {
               "year": "2026",
-              "value": 17.11,
-              "rawUnfiltered": 17.11
+              "value": 17.03,
+              "rawUnfiltered": 17.03
             }
           ]
         },
@@ -10961,7 +10961,7 @@
           "sampleSizeN": 10,
           "sampleNote": "N=10 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 2.19,
+          "current": 2.18,
           "avg10y": 0.92,
           "median10y": 0.88,
           "min10y": 0.58,
@@ -10971,11 +10971,11 @@
           "std10y": 0.28,
           "upper1Sigma": 1.21,
           "lower1Sigma": 0.64,
-          "zScore": 4.47,
+          "zScore": 4.43,
           "percentile": 100.0,
           "rangePositionPct": 100.0,
-          "diffVsAvgPct": 137.0,
-          "diffVsMedianPct": 150.3,
+          "diffVsAvgPct": 135.9,
+          "diffVsMedianPct": 149.1,
           "series": [
             {
               "year": "2016",
@@ -11029,7 +11029,7 @@
             },
             {
               "year": "2026",
-              "value": 2.19,
+              "value": 2.18,
               "rawUnfiltered": null
             }
           ]
@@ -11038,7 +11038,7 @@
           "sampleSizeN": 10,
           "sampleNote": "N=10 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 11.06,
+          "current": 11.01,
           "avg10y": 5.13,
           "median10y": 5.1,
           "min10y": 2.73,
@@ -11048,11 +11048,11 @@
           "std10y": 1.56,
           "upper1Sigma": 6.69,
           "lower1Sigma": 3.57,
-          "zScore": 3.81,
+          "zScore": 3.78,
           "percentile": 100.0,
           "rangePositionPct": 100.0,
-          "diffVsAvgPct": 115.6,
-          "diffVsMedianPct": 117.1,
+          "diffVsAvgPct": 114.7,
+          "diffVsMedianPct": 116.1,
           "series": [
             {
               "year": "2016",
@@ -11106,7 +11106,7 @@
             },
             {
               "year": "2026",
-              "value": 11.06,
+              "value": 11.01,
               "rawUnfiltered": null
             }
           ]
@@ -11115,7 +11115,7 @@
           "sampleSizeN": 10,
           "sampleNote": "N=10 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 3.73,
+          "current": 3.71,
           "avg10y": 1.64,
           "median10y": 1.56,
           "min10y": 1.11,
@@ -11125,11 +11125,11 @@
           "std10y": 0.44,
           "upper1Sigma": 2.08,
           "lower1Sigma": 1.2,
-          "zScore": 4.75,
+          "zScore": 4.7,
           "percentile": 100.0,
           "rangePositionPct": 100.0,
-          "diffVsAvgPct": 127.6,
-          "diffVsMedianPct": 139.9,
+          "diffVsAvgPct": 126.4,
+          "diffVsMedianPct": 138.6,
           "series": [
             {
               "year": "2016",
@@ -11183,7 +11183,7 @@
             },
             {
               "year": "2026",
-              "value": 3.73,
+              "value": 3.71,
               "rawUnfiltered": null
             }
           ]
@@ -11192,7 +11192,7 @@
           "sampleSizeN": 8,
           "sampleNote": "N=8 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 52.49,
+          "current": 52.25,
           "avg10y": 20.74,
           "median10y": 15.5,
           "min10y": 4.25,
@@ -11202,11 +11202,11 @@
           "std10y": 17.06,
           "upper1Sigma": 37.8,
           "lower1Sigma": 3.68,
-          "zScore": 1.86,
-          "percentile": 100.0,
-          "rangePositionPct": 100.0,
-          "diffVsAvgPct": 153.1,
-          "diffVsMedianPct": 238.8,
+          "zScore": 1.85,
+          "percentile": 88.0,
+          "rangePositionPct": 99.8,
+          "diffVsAvgPct": 151.9,
+          "diffVsMedianPct": 237.2,
           "series": [
             {
               "year": "2016",
@@ -11260,7 +11260,7 @@
             },
             {
               "year": "2026",
-              "value": 52.49,
+              "value": 52.25,
               "rawUnfiltered": null
             }
           ]
@@ -11269,7 +11269,7 @@
           "sampleSizeN": 10,
           "sampleNote": "N=10 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 2.12,
+          "current": 2.13,
           "avg10y": 5.04,
           "median10y": 4.68,
           "min10y": 2.92,
@@ -11282,8 +11282,8 @@
           "zScore": -2.34,
           "percentile": 0.0,
           "rangePositionPct": 0.0,
-          "diffVsAvgPct": -58.0,
-          "diffVsMedianPct": -54.7,
+          "diffVsAvgPct": -57.8,
+          "diffVsMedianPct": -54.5,
           "series": [
             {
               "year": "2016",
@@ -11337,7 +11337,7 @@
             },
             {
               "year": "2026",
-              "value": 2.12,
+              "value": 2.13,
               "rawUnfiltered": null
             }
           ]
@@ -11440,14 +11440,14 @@
             "ticker": "PPA.AT",
             "name": "Piraeus Port Authority S.A.",
             "country": "Grčija (ATHEX)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 1.06,
-            "pe": 14.21,
-            "forwardPe": 21.36,
-            "pb": 2.44,
-            "evEbitda": 8.71,
-            "ps": 4.43,
+            "marketCapEurBn": 1.03,
+            "pe": 13.58,
+            "forwardPe": 20.68,
+            "pb": 2.36,
+            "evEbitda": 8.89,
+            "ps": 4.29,
             "divYieldPct": 4.53,
             "roePct": 16.8,
             "ebitdaMarginPct": 48.67
@@ -11456,14 +11456,14 @@
             "ticker": "OLTH.AT",
             "name": "Thessaloniki Port Authority",
             "country": "Grčija (ATHEX)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 0.39,
-            "pe": 12.5,
+            "marketCapEurBn": 0.4,
+            "pe": 12.56,
             "forwardPe": null,
-            "pb": 1.94,
-            "evEbitda": 6.61,
-            "ps": 3.51,
+            "pb": 1.95,
+            "evEbitda": 6.84,
+            "ps": 3.52,
             "divYieldPct": 5.71,
             "roePct": 15.8,
             "ebitdaMarginPct": 42.17
@@ -11472,7 +11472,7 @@
             "ticker": "HHFA.DE",
             "name": "Hamburger Hafen und Logistik",
             "country": "Nemčija (XETRA)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
             "marketCapEurBn": 1.62,
             "pe": null,
@@ -11488,14 +11488,14 @@
             "ticker": "1199.HK",
             "name": "COSCO Shipping Ports Ltd.",
             "country": "Hongkong (HKEX)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 3.15,
-            "pe": 9.07,
-            "forwardPe": 8.28,
+            "marketCapEurBn": 3.17,
+            "pe": 9.11,
+            "forwardPe": 8.31,
             "pb": 0.49,
-            "evEbitda": 53.43,
-            "ps": 14.76,
+            "evEbitda": 53.65,
+            "ps": 14.83,
             "divYieldPct": 4.29,
             "roePct": 5.8,
             "ebitdaMarginPct": 30.56
@@ -11504,14 +11504,14 @@
             "ticker": "0144.HK",
             "name": "China Merchants Port Holdings",
             "country": "Hongkong (HKEX)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 8.41,
-            "pe": 10.72,
-            "forwardPe": 8.88,
-            "pb": 0.62,
-            "evEbitda": 14.82,
-            "ps": 5.08,
+            "marketCapEurBn": 8.55,
+            "pe": 10.86,
+            "forwardPe": 8.99,
+            "pb": 0.63,
+            "evEbitda": 14.94,
+            "ps": 5.14,
             "divYieldPct": 4.21,
             "roePct": 6.2,
             "ebitdaMarginPct": 52.76
@@ -11520,66 +11520,66 @@
             "ticker": "600018.SS",
             "name": "Shanghai Int. Port Group",
             "country": "Kitajska (SSE)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 137.35,
-            "pe": 8.94,
-            "forwardPe": 8.79,
-            "pb": 0.92,
-            "evEbitda": 11.66,
-            "ps": 3.23,
+            "marketCapEurBn": 136.19,
+            "pe": 8.86,
+            "forwardPe": 8.71,
+            "pb": 0.91,
+            "evEbitda": 11.58,
+            "ps": 3.2,
             "divYieldPct": 3.28,
             "roePct": 10.6,
             "ebitdaMarginPct": 34.42
           }
         ],
         "peerAverage": {
-          "pe": 11.09,
-          "forwardPe": 13.15,
-          "pb": 1.42,
-          "evEbitda": 17.89,
+          "pe": 10.99,
+          "forwardPe": 13.03,
+          "pb": 1.41,
+          "evEbitda": 18.0,
           "ps": 5.32,
           "divYieldPct": 4.4,
           "roePct": 9.27,
           "ebitdaMarginPct": 37.26
         },
         "peerMedian": {
-          "pe": 10.72,
-          "forwardPe": 8.88,
+          "pe": 10.86,
+          "forwardPe": 8.99,
           "pb": 1.43,
-          "evEbitda": 11.87,
-          "ps": 3.97,
+          "evEbitda": 11.83,
+          "ps": 3.91,
           "divYieldPct": 4.29,
           "roePct": 8.4,
           "ebitdaMarginPct": 38.3
         },
         "premiumVsPeerMedianPct": {
-          "pe": 59.6,
-          "forwardPe": 92.7,
-          "pb": 53.1,
-          "evEbitda": -6.8,
-          "ps": -6.0,
-          "divYieldPct": -50.6,
+          "pe": 56.8,
+          "forwardPe": 89.4,
+          "pb": 52.4,
+          "evEbitda": -6.9,
+          "ps": -5.1,
+          "divYieldPct": -50.3,
           "roePct": 52.0,
           "ebitdaMarginPct": -12.6
         },
         "premiumVsPeerAvgPct": {
-          "pe": 54.3,
-          "forwardPe": 30.1,
-          "pb": 54.2,
-          "evEbitda": -38.2,
-          "ps": -29.9,
-          "divYieldPct": -51.8,
+          "pe": 55.0,
+          "forwardPe": 30.7,
+          "pb": 54.6,
+          "evEbitda": -38.8,
+          "ps": -30.3,
+          "divYieldPct": -51.6,
           "roePct": 37.8,
           "ebitdaMarginPct": -10.1
         },
         "impliedPrices": {
-          "byPeerMedianPe": 67.98,
-          "byPeerMedianPb": 70.85,
-          "byPeerMedianEvEbitda": 116.45,
-          "blendedPeerFairValue": 85.09,
-          "blendedUpsidePct": -21.6,
-          "blendedMosPct": -27.5
+          "byPeerMedianPe": 68.87,
+          "byPeerMedianPb": 70.84,
+          "byPeerMedianEvEbitda": 116.04,
+          "blendedPeerFairValue": 85.25,
+          "blendedUpsidePct": -21.1,
+          "blendedMosPct": -26.7
         }
       },
       "ivHistory": [
@@ -11609,7 +11609,7 @@
         },
         {
           "period": "9M 2026 TTM",
-          "sharePrice": 108.5,
+          "sharePrice": 108.0,
           "intrinsicValueScale": 1.0,
           "isIllustrative": false
         }
@@ -11743,10 +11743,6 @@
         ]
       },
       "priceHistory1Y": [
-        {
-          "date": "2025-11-28",
-          "close": 67.5
-        },
         {
           "date": "2025-12-01",
           "close": 68.5
@@ -12742,6 +12738,10 @@
         {
           "date": "2026-11-27",
           "close": 108.5
+        },
+        {
+          "date": "2026-11-30",
+          "close": 108.0
         }
       ]
     },
@@ -12898,13 +12898,13 @@
         "ebitTtmIsEstimate": true
       },
       "current": {
-        "asOfDate": "2026-11-27",
-        "price": 77.8,
-        "change1YPct": 14.41,
-        "marketCapM": 1205.72,
-        "issuedMarketCapM": 1339.69,
-        "effectiveMarketCapM": 1205.72,
-        "enterpriseValueM": 1205.72,
+        "asOfDate": "2026-11-30",
+        "price": 76.6,
+        "change1YPct": 13.48,
+        "marketCapM": 1187.12,
+        "issuedMarketCapM": 1319.03,
+        "effectiveMarketCapM": 1187.12,
+        "enterpriseValueM": 1187.12,
         "rawNetDebtM": 0.0,
         "operatingCashBufferM": 0.0,
         "netDebtM": 0.0,
@@ -12930,13 +12930,13 @@
         "bvps": 50.46,
         "dps": 2.75,
         "payoutRatioPct": 34.5,
-        "pe": 9.76,
+        "pe": 9.61,
         "peFy25": 9.04,
-        "pb": 1.54,
+        "pb": 1.52,
         "evEbitda": null,
-        "ps": 1.27,
-        "pFcf": 11.7,
-        "divYieldPct": 3.53,
+        "ps": 1.25,
+        "pFcf": 11.52,
+        "divYieldPct": 3.59,
         "roePct": 15.8,
         "roaPct": 3.89,
         "roicPct": 15.28,
@@ -12950,7 +12950,7 @@
         "netIncomeCagrPct": 14.53,
         "equityCagrPct": 10.44,
         "dpsCagrPct": 13.14,
-        "priceCagrPct": 19.39,
+        "priceCagrPct": 19.21,
         "priceCagrStartYear": 2016
       },
       "history": [
@@ -13330,7 +13330,7 @@
           "sampleSizeN": 10,
           "sampleNote": "N=10 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 9.76,
+          "current": 9.61,
           "avg10y": 6.61,
           "median10y": 6.47,
           "min10y": 5.08,
@@ -13340,11 +13340,11 @@
           "std10y": 1.25,
           "upper1Sigma": 7.86,
           "lower1Sigma": 5.37,
-          "zScore": 2.53,
+          "zScore": 2.41,
           "percentile": 100.0,
           "rangePositionPct": 100.0,
-          "diffVsAvgPct": 47.6,
-          "diffVsMedianPct": 50.7,
+          "diffVsAvgPct": 45.4,
+          "diffVsMedianPct": 48.4,
           "series": [
             {
               "year": "2016",
@@ -13398,8 +13398,8 @@
             },
             {
               "year": "2026",
-              "value": 9.76,
-              "rawUnfiltered": 9.76
+              "value": 9.61,
+              "rawUnfiltered": 9.61
             }
           ]
         },
@@ -13407,7 +13407,7 @@
           "sampleSizeN": 10,
           "sampleNote": "N=10 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 1.54,
+          "current": 1.52,
           "avg10y": 0.81,
           "median10y": 0.73,
           "min10y": 0.62,
@@ -13417,11 +13417,11 @@
           "std10y": 0.23,
           "upper1Sigma": 1.04,
           "lower1Sigma": 0.58,
-          "zScore": 3.21,
+          "zScore": 3.13,
           "percentile": 100.0,
           "rangePositionPct": 100.0,
-          "diffVsAvgPct": 90.1,
-          "diffVsMedianPct": 111.0,
+          "diffVsAvgPct": 87.7,
+          "diffVsMedianPct": 108.2,
           "series": [
             {
               "year": "2016",
@@ -13475,7 +13475,7 @@
             },
             {
               "year": "2026",
-              "value": 1.54,
+              "value": 1.52,
               "rawUnfiltered": null
             }
           ]
@@ -13563,7 +13563,7 @@
           "sampleSizeN": 10,
           "sampleNote": "N=10 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 1.27,
+          "current": 1.25,
           "avg10y": 0.59,
           "median10y": 0.52,
           "min10y": 0.42,
@@ -13573,11 +13573,11 @@
           "std10y": 0.23,
           "upper1Sigma": 0.82,
           "lower1Sigma": 0.37,
-          "zScore": 3.01,
+          "zScore": 2.92,
           "percentile": 100.0,
           "rangePositionPct": 100.0,
-          "diffVsAvgPct": 114.9,
-          "diffVsMedianPct": 144.2,
+          "diffVsAvgPct": 111.5,
+          "diffVsMedianPct": 140.4,
           "series": [
             {
               "year": "2016",
@@ -13631,7 +13631,7 @@
             },
             {
               "year": "2026",
-              "value": 1.27,
+              "value": 1.25,
               "rawUnfiltered": null
             }
           ]
@@ -13640,7 +13640,7 @@
           "sampleSizeN": 8,
           "sampleNote": "N=8 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 11.7,
+          "current": 11.52,
           "avg10y": 6.49,
           "median10y": 5.87,
           "min10y": 4.2,
@@ -13650,11 +13650,11 @@
           "std10y": 2.35,
           "upper1Sigma": 8.84,
           "lower1Sigma": 4.14,
-          "zScore": 2.21,
+          "zScore": 2.14,
           "percentile": 100.0,
           "rangePositionPct": 100.0,
-          "diffVsAvgPct": 80.2,
-          "diffVsMedianPct": 99.3,
+          "diffVsAvgPct": 77.4,
+          "diffVsMedianPct": 96.3,
           "series": [
             {
               "year": "2016",
@@ -13708,7 +13708,7 @@
             },
             {
               "year": "2026",
-              "value": 11.7,
+              "value": 11.52,
               "rawUnfiltered": null
             }
           ]
@@ -13717,7 +13717,7 @@
           "sampleSizeN": 9,
           "sampleNote": "N=9 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 3.53,
+          "current": 3.59,
           "avg10y": 4.98,
           "median10y": 5.23,
           "min10y": 3.05,
@@ -13727,11 +13727,11 @@
           "std10y": 1.2,
           "upper1Sigma": 6.18,
           "lower1Sigma": 3.79,
-          "zScore": -1.21,
+          "zScore": -1.16,
           "percentile": 22.0,
-          "rangePositionPct": 13.2,
-          "diffVsAvgPct": -29.1,
-          "diffVsMedianPct": -32.5,
+          "rangePositionPct": 14.8,
+          "diffVsAvgPct": -27.9,
+          "diffVsMedianPct": -31.4,
           "series": [
             {
               "year": "2016",
@@ -13785,7 +13785,7 @@
             },
             {
               "year": "2026",
-              "value": 3.53,
+              "value": 3.59,
               "rawUnfiltered": null
             }
           ]
@@ -13888,14 +13888,14 @@
             "ticker": "HNR1.DE",
             "name": "Hannover Rück SE",
             "country": "Nemčija (XETRA)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 35.6,
-            "pe": 12.82,
-            "forwardPe": 11.9,
-            "pb": 2.6,
+            "marketCapEurBn": 35.82,
+            "pe": 12.9,
+            "forwardPe": 12.0,
+            "pb": 2.62,
             "evEbitda": null,
-            "ps": 1.56,
+            "ps": 1.57,
             "divYieldPct": 4.25,
             "roePct": 21.4,
             "ebitdaMarginPct": 14.94
@@ -13904,12 +13904,12 @@
             "ticker": "MUV2.DE",
             "name": "Munich Re (Münchener Rück)",
             "country": "Nemčija (XETRA)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 73.65,
-            "pe": 10.89,
-            "forwardPe": 11.35,
-            "pb": 2.21,
+            "marketCapEurBn": 73.4,
+            "pe": 10.93,
+            "forwardPe": 11.31,
+            "pb": 2.2,
             "evEbitda": null,
             "ps": 1.16,
             "divYieldPct": 4.14,
@@ -13920,12 +13920,12 @@
             "ticker": "SCR.PA",
             "name": "SCOR SE",
             "country": "Francija (Euronext)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 6.45,
-            "pe": 7.98,
-            "forwardPe": 7.86,
-            "pb": 1.49,
+            "marketCapEurBn": 6.49,
+            "pe": 8.04,
+            "forwardPe": 7.94,
+            "pb": 1.5,
             "evEbitda": null,
             "ps": 0.42,
             "divYieldPct": 5.42,
@@ -13936,14 +13936,14 @@
             "ticker": "SREN.SW",
             "name": "Swiss Re AG",
             "country": "Švica (SIX)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 49.74,
-            "pe": 11.84,
-            "forwardPe": 11.98,
-            "pb": 2.25,
+            "marketCapEurBn": 50.32,
+            "pe": 11.99,
+            "forwardPe": 12.13,
+            "pb": 2.27,
             "evEbitda": null,
-            "ps": 1.09,
+            "ps": 1.11,
             "divYieldPct": 4.17,
             "roePct": 19.8,
             "ebitdaMarginPct": 15.95
@@ -13952,14 +13952,14 @@
             "ticker": "VIG.VI",
             "name": "Vienna Insurance Group AG",
             "country": "Avstrija (WBAG)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 9.31,
-            "pe": 6.63,
-            "forwardPe": 8.95,
-            "pb": 1.28,
+            "marketCapEurBn": 10.05,
+            "pe": 7.28,
+            "forwardPe": 9.68,
+            "pb": 1.41,
             "evEbitda": null,
-            "ps": 0.65,
+            "ps": 0.7,
             "divYieldPct": 2.35,
             "roePct": 12.9,
             "ebitdaMarginPct": 13.02
@@ -13968,14 +13968,14 @@
             "ticker": "UQA.VI",
             "name": "UNIQA Insurance Group AG",
             "country": "Avstrija (WBAG)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 5.83,
-            "pe": 13.0,
-            "forwardPe": 11.55,
-            "pb": 1.78,
+            "marketCapEurBn": 6.09,
+            "pe": 13.59,
+            "forwardPe": 12.07,
+            "pb": 1.99,
             "evEbitda": null,
-            "ps": 0.72,
+            "ps": 0.76,
             "divYieldPct": 3.9,
             "roePct": 14.2,
             "ebitdaMarginPct": 6.63
@@ -13984,14 +13984,14 @@
             "ticker": "PZU.WA",
             "name": "PZU Group S.A.",
             "country": "Poljska (GPW)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 13.3,
-            "pe": 10.02,
-            "forwardPe": 10.94,
+            "marketCapEurBn": 13.36,
+            "pe": 10.04,
+            "forwardPe": 10.97,
             "pb": 1.67,
             "evEbitda": null,
-            "ps": 0.95,
+            "ps": 0.96,
             "divYieldPct": 6.51,
             "roePct": 17.3,
             "ebitdaMarginPct": 38.95
@@ -14000,11 +14000,11 @@
             "ticker": "MAP.MC",
             "name": "Mapfre S.A. (Mapfre Re)",
             "country": "Španija (BME)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 12.44,
-            "pe": 10.67,
-            "forwardPe": 9.59,
+            "marketCapEurBn": 12.5,
+            "pe": 10.72,
+            "forwardPe": 9.64,
             "pb": 1.32,
             "evEbitda": null,
             "ps": 0.4,
@@ -14014,51 +14014,51 @@
           }
         ],
         "peerAverage": {
-          "pe": 10.48,
-          "forwardPe": 10.52,
-          "pb": 1.82,
+          "pe": 10.69,
+          "forwardPe": 10.72,
+          "pb": 1.87,
           "evEbitda": null,
-          "ps": 0.87,
+          "ps": 0.89,
           "divYieldPct": 4.39,
           "roePct": 17.11,
           "ebitdaMarginPct": 15.79
         },
         "peerMedian": {
-          "pe": 10.78,
+          "pe": 10.82,
           "forwardPe": 11.14,
-          "pb": 1.73,
+          "pb": 1.83,
           "evEbitda": null,
-          "ps": 0.83,
+          "ps": 0.86,
           "divYieldPct": 4.21,
           "roePct": 17.85,
           "ebitdaMarginPct": 13.02
         },
         "premiumVsPeerMedianPct": {
-          "pe": -9.5,
-          "forwardPe": -12.4,
-          "pb": -11.0,
+          "pe": -11.2,
+          "forwardPe": -13.7,
+          "pb": -16.9,
           "evEbitda": null,
-          "ps": 53.0,
-          "divYieldPct": -16.2,
+          "ps": 45.3,
+          "divYieldPct": -14.7,
           "roePct": -11.5,
           "ebitdaMarginPct": null
         },
         "premiumVsPeerAvgPct": {
-          "pe": -6.9,
-          "forwardPe": -7.2,
-          "pb": -15.4,
+          "pe": -10.1,
+          "forwardPe": -10.4,
+          "pb": -18.7,
           "evEbitda": null,
-          "ps": 46.0,
-          "divYieldPct": -19.6,
+          "ps": 40.4,
+          "divYieldPct": -18.2,
           "roePct": -7.7,
           "ebitdaMarginPct": null
         },
         "impliedPrices": {
-          "byPeerMedianPe": 85.93,
-          "byPeerMedianPb": 87.4,
-          "blendedPeerFairValue": 86.67,
-          "blendedUpsidePct": 11.4,
-          "blendedMosPct": 10.2
+          "byPeerMedianPe": 86.24,
+          "byPeerMedianPb": 92.22,
+          "blendedPeerFairValue": 89.23,
+          "blendedUpsidePct": 16.5,
+          "blendedMosPct": 14.2
         }
       },
       "ivHistory": [
@@ -14088,7 +14088,7 @@
         },
         {
           "period": "9M 2026 TTM",
-          "sharePrice": 77.8,
+          "sharePrice": 76.6,
           "intrinsicValueScale": 1.0,
           "isIllustrative": false
         }
@@ -14305,10 +14305,6 @@
         ]
       },
       "priceHistory1Y": [
-        {
-          "date": "2025-11-28",
-          "close": 68.0
-        },
         {
           "date": "2025-12-01",
           "close": 67.5
@@ -15304,6 +15300,10 @@
         {
           "date": "2026-11-27",
           "close": 77.8
+        },
+        {
+          "date": "2026-11-30",
+          "close": 76.6
         }
       ]
     },
@@ -15458,13 +15458,13 @@
         "ebitTtmIsEstimate": true
       },
       "current": {
-        "asOfDate": "2026-11-27",
-        "price": 141.0,
-        "change1YPct": 57.54,
-        "marketCapM": 917.27,
-        "issuedMarketCapM": 921.5,
-        "effectiveMarketCapM": 917.27,
-        "enterpriseValueM": 1243.79,
+        "asOfDate": "2026-11-30",
+        "price": 142.0,
+        "change1YPct": 57.78,
+        "marketCapM": 923.78,
+        "issuedMarketCapM": 928.04,
+        "effectiveMarketCapM": 923.78,
+        "enterpriseValueM": 1250.3,
         "rawNetDebtM": 311.26,
         "operatingCashBufferM": 15.26,
         "netDebtM": 326.52,
@@ -15490,13 +15490,13 @@
         "bvps": 112.83,
         "dps": 4.6,
         "payoutRatioPct": 43.9,
-        "pe": 13.44,
+        "pe": 13.54,
         "peFy25": 9.72,
-        "pb": 1.25,
-        "evEbitda": 4.61,
-        "ps": 1.2,
-        "pFcf": 15.66,
-        "divYieldPct": 3.26,
+        "pb": 1.26,
+        "evEbitda": 4.64,
+        "ps": 1.21,
+        "pFcf": 15.77,
+        "divYieldPct": 3.24,
         "roePct": 9.3,
         "roaPct": 4.57,
         "roicPct": 6.59,
@@ -15510,7 +15510,7 @@
         "netIncomeCagrPct": 5.65,
         "equityCagrPct": 0.4,
         "dpsCagrPct": -0.83,
-        "priceCagrPct": 7.09,
+        "priceCagrPct": 7.16,
         "priceCagrStartYear": 2016
       },
       "history": [
@@ -15893,7 +15893,7 @@
             "2017: 59.6x (izločen osamelec >38x)",
             "2019: 388.6x (izločen osamelec >38x)"
           ],
-          "current": 13.44,
+          "current": 13.54,
           "avg10y": 9.93,
           "median10y": 9.69,
           "min10y": 8.18,
@@ -15903,11 +15903,11 @@
           "std10y": 1.41,
           "upper1Sigma": 11.34,
           "lower1Sigma": 8.52,
-          "zScore": 2.49,
+          "zScore": 2.56,
           "percentile": 100.0,
           "rangePositionPct": 100.0,
-          "diffVsAvgPct": 35.3,
-          "diffVsMedianPct": 38.7,
+          "diffVsAvgPct": 36.3,
+          "diffVsMedianPct": 39.7,
           "series": [
             {
               "year": "2016",
@@ -15961,8 +15961,8 @@
             },
             {
               "year": "2026",
-              "value": 13.44,
-              "rawUnfiltered": 13.44
+              "value": 13.54,
+              "rawUnfiltered": 13.54
             }
           ]
         },
@@ -15970,7 +15970,7 @@
           "sampleSizeN": 10,
           "sampleNote": "N=10 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 1.25,
+          "current": 1.26,
           "avg10y": 0.64,
           "median10y": 0.61,
           "min10y": 0.48,
@@ -15980,11 +15980,11 @@
           "std10y": 0.11,
           "upper1Sigma": 0.76,
           "lower1Sigma": 0.53,
-          "zScore": 5.29,
+          "zScore": 5.37,
           "percentile": 100.0,
           "rangePositionPct": 100.0,
-          "diffVsAvgPct": 94.4,
-          "diffVsMedianPct": 103.3,
+          "diffVsAvgPct": 96.0,
+          "diffVsMedianPct": 104.9,
           "series": [
             {
               "year": "2016",
@@ -16038,7 +16038,7 @@
             },
             {
               "year": "2026",
-              "value": 1.25,
+              "value": 1.26,
               "rawUnfiltered": null
             }
           ]
@@ -16047,7 +16047,7 @@
           "sampleSizeN": 10,
           "sampleNote": "N=10 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 4.61,
+          "current": 4.64,
           "avg10y": 2.86,
           "median10y": 2.7,
           "min10y": 2.14,
@@ -16057,11 +16057,11 @@
           "std10y": 0.63,
           "upper1Sigma": 3.49,
           "lower1Sigma": 2.24,
-          "zScore": 2.8,
+          "zScore": 2.85,
           "percentile": 100.0,
           "rangePositionPct": 100.0,
-          "diffVsAvgPct": 61.1,
-          "diffVsMedianPct": 70.7,
+          "diffVsAvgPct": 62.2,
+          "diffVsMedianPct": 71.9,
           "series": [
             {
               "year": "2016",
@@ -16115,7 +16115,7 @@
             },
             {
               "year": "2026",
-              "value": 4.61,
+              "value": 4.64,
               "rawUnfiltered": null
             }
           ]
@@ -16124,7 +16124,7 @@
           "sampleSizeN": 10,
           "sampleNote": "N=10 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 1.2,
+          "current": 1.21,
           "avg10y": 0.6,
           "median10y": 0.56,
           "min10y": 0.44,
@@ -16134,11 +16134,11 @@
           "std10y": 0.12,
           "upper1Sigma": 0.72,
           "lower1Sigma": 0.48,
-          "zScore": 4.98,
+          "zScore": 5.07,
           "percentile": 100.0,
           "rangePositionPct": 100.0,
-          "diffVsAvgPct": 99.3,
-          "diffVsMedianPct": 112.4,
+          "diffVsAvgPct": 101.0,
+          "diffVsMedianPct": 114.2,
           "series": [
             {
               "year": "2016",
@@ -16192,7 +16192,7 @@
             },
             {
               "year": "2026",
-              "value": 1.2,
+              "value": 1.21,
               "rawUnfiltered": null
             }
           ]
@@ -16201,7 +16201,7 @@
           "sampleSizeN": 10,
           "sampleNote": "N=10 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 15.66,
+          "current": 15.77,
           "avg10y": 14.61,
           "median10y": 8.14,
           "min10y": 4.69,
@@ -16213,9 +16213,9 @@
           "lower1Sigma": 0.0,
           "zScore": 0.06,
           "percentile": 80.0,
-          "rangePositionPct": 17.8,
-          "diffVsAvgPct": 7.2,
-          "diffVsMedianPct": 92.3,
+          "rangePositionPct": 18.0,
+          "diffVsAvgPct": 8.0,
+          "diffVsMedianPct": 93.6,
           "series": [
             {
               "year": "2016",
@@ -16269,7 +16269,7 @@
             },
             {
               "year": "2026",
-              "value": 15.66,
+              "value": 15.77,
               "rawUnfiltered": null
             }
           ]
@@ -16278,7 +16278,7 @@
           "sampleSizeN": 9,
           "sampleNote": "N=9 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 3.26,
+          "current": 3.24,
           "avg10y": 9.2,
           "median10y": 8.03,
           "min10y": 4.42,
@@ -16291,8 +16291,8 @@
           "zScore": -1.02,
           "percentile": 0.0,
           "rangePositionPct": 0.0,
-          "diffVsAvgPct": -64.6,
-          "diffVsMedianPct": -59.4,
+          "diffVsAvgPct": -64.8,
+          "diffVsMedianPct": -59.7,
           "series": [
             {
               "year": "2016",
@@ -16346,7 +16346,7 @@
             },
             {
               "year": "2026",
-              "value": 3.26,
+              "value": 3.24,
               "rawUnfiltered": null
             }
           ]
@@ -16449,14 +16449,14 @@
             "ticker": "TKA.VI",
             "name": "Telekom Austria AG (A1)",
             "country": "Avstrija (WBAG)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 5.58,
-            "pe": 8.4,
-            "forwardPe": 7.65,
-            "pb": 0.99,
-            "evEbitda": 4.27,
-            "ps": 0.99,
+            "marketCapEurBn": 5.64,
+            "pe": 8.59,
+            "forwardPe": 7.82,
+            "pb": 1.01,
+            "evEbitda": 4.19,
+            "ps": 1.0,
             "divYieldPct": 4.86,
             "roePct": 12.3,
             "ebitdaMarginPct": 29.68
@@ -16465,13 +16465,13 @@
             "ticker": "OPL.WA",
             "name": "Orange Polska S.A.",
             "country": "Poljska (GPW)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 4.93,
-            "pe": 22.68,
-            "forwardPe": 22.37,
-            "pb": 1.6,
-            "evEbitda": 8.7,
+            "marketCapEurBn": 4.94,
+            "pe": 22.71,
+            "forwardPe": 22.41,
+            "pb": 1.61,
+            "evEbitda": 8.73,
             "ps": 1.6,
             "divYieldPct": 3.7,
             "roePct": 7.1,
@@ -16481,14 +16481,14 @@
             "ticker": "DTE.DE",
             "name": "Deutsche Telekom AG",
             "country": "Nemčija (XETRA)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 130.66,
-            "pe": 14.69,
-            "forwardPe": 10.66,
-            "pb": 2.1,
-            "evEbitda": 6.75,
-            "ps": 1.07,
+            "marketCapEurBn": 129.47,
+            "pe": 14.55,
+            "forwardPe": 10.56,
+            "pb": 2.08,
+            "evEbitda": 6.77,
+            "ps": 1.06,
             "divYieldPct": 3.8,
             "roePct": 15.4,
             "ebitdaMarginPct": 35.76
@@ -16497,14 +16497,14 @@
             "ticker": "KPN.AS",
             "name": "Koninklijke KPN N.V.",
             "country": "Nizozemska (Euronext)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 16.54,
-            "pe": 19.94,
-            "forwardPe": 16.33,
+            "marketCapEurBn": 16.55,
+            "pe": 19.95,
+            "forwardPe": 16.34,
             "pb": 5.12,
-            "evEbitda": 9.72,
-            "ps": 2.81,
+            "evEbitda": 9.74,
+            "ps": 2.82,
             "divYieldPct": 4.35,
             "roePct": 27.3,
             "ebitdaMarginPct": 40.98
@@ -16513,14 +16513,14 @@
             "ticker": "ORA.PA",
             "name": "Orange S.A.",
             "country": "Francija (Euronext)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 40.92,
-            "pe": 3.8,
-            "forwardPe": 13.94,
-            "pb": 1.29,
+            "marketCapEurBn": 40.66,
+            "pe": 3.78,
+            "forwardPe": 13.79,
+            "pb": 1.28,
             "evEbitda": 7.41,
-            "ps": 0.99,
+            "ps": 0.98,
             "divYieldPct": 4.96,
             "roePct": 14.2,
             "ebitdaMarginPct": 29.17
@@ -16529,13 +16529,13 @@
             "ticker": "PROX.BR",
             "name": "Proximus PLC",
             "country": "Belgija (Euronext)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 2.03,
-            "pe": 5.32,
-            "forwardPe": 6.69,
+            "marketCapEurBn": 2.02,
+            "pe": 5.43,
+            "forwardPe": 6.66,
             "pb": 0.5,
-            "evEbitda": 5.55,
+            "evEbitda": 5.56,
             "ps": 0.33,
             "divYieldPct": 9.73,
             "roePct": 8.0,
@@ -16545,14 +16545,14 @@
             "ticker": "ELISA.HE",
             "name": "Elisa Oyj",
             "country": "Finska (Nasdaq Helsinki)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 5.17,
-            "pe": 15.71,
-            "forwardPe": 13.09,
-            "pb": 3.89,
-            "evEbitda": 9.44,
-            "ps": 2.3,
+            "marketCapEurBn": 5.2,
+            "pe": 15.79,
+            "forwardPe": 13.16,
+            "pb": 3.91,
+            "evEbitda": 9.45,
+            "ps": 2.31,
             "divYieldPct": 7.43,
             "roePct": 26.1,
             "ebitdaMarginPct": 31.52
@@ -16561,66 +16561,66 @@
             "ticker": "TELIA.ST",
             "name": "Telia Company AB",
             "country": "Švedska (Nasdaq Stockholm)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 200.46,
-            "pe": 37.76,
-            "forwardPe": 26.14,
-            "pb": 3.58,
-            "evEbitda": 10.42,
-            "ps": 2.41,
+            "marketCapEurBn": 199.67,
+            "pe": 38.18,
+            "forwardPe": 26.04,
+            "pb": 3.57,
+            "evEbitda": 10.48,
+            "ps": 2.4,
             "divYieldPct": 4.21,
             "roePct": 10.4,
             "ebitdaMarginPct": 32.57
           }
         ],
         "peerAverage": {
-          "pe": 16.04,
-          "forwardPe": 14.61,
-          "pb": 2.38,
-          "evEbitda": 7.78,
+          "pe": 16.12,
+          "forwardPe": 14.6,
+          "pb": 2.39,
+          "evEbitda": 7.79,
           "ps": 1.56,
           "divYieldPct": 5.38,
           "roePct": 15.1,
           "ebitdaMarginPct": 30.64
         },
         "peerMedian": {
-          "pe": 15.2,
-          "forwardPe": 13.52,
+          "pe": 15.17,
+          "forwardPe": 13.47,
           "pb": 1.85,
-          "evEbitda": 8.05,
+          "evEbitda": 8.07,
           "ps": 1.33,
           "divYieldPct": 4.61,
           "roePct": 13.25,
           "ebitdaMarginPct": 30.6
         },
         "premiumVsPeerMedianPct": {
-          "pe": -11.6,
-          "forwardPe": -0.6,
-          "pb": -32.4,
-          "evEbitda": -42.7,
-          "ps": -9.8,
-          "divYieldPct": -29.3,
+          "pe": -10.7,
+          "forwardPe": 0.5,
+          "pb": -31.9,
+          "evEbitda": -42.5,
+          "ps": -9.0,
+          "divYieldPct": -29.7,
           "roePct": -29.8,
           "ebitdaMarginPct": 15.5
         },
         "premiumVsPeerAvgPct": {
-          "pe": -16.2,
-          "forwardPe": -8.0,
-          "pb": -47.5,
-          "evEbitda": -40.7,
-          "ps": -23.1,
-          "divYieldPct": -39.4,
+          "pe": -16.0,
+          "forwardPe": -7.3,
+          "pb": -47.3,
+          "evEbitda": -40.4,
+          "ps": -22.4,
+          "divYieldPct": -39.8,
           "roePct": -38.4,
           "ebitdaMarginPct": 15.3
         },
         "impliedPrices": {
-          "byPeerMedianPe": 159.46,
-          "byPeerMedianPb": 208.68,
-          "byPeerMedianEvEbitda": 246.21,
-          "blendedPeerFairValue": 204.78,
-          "blendedUpsidePct": 45.2,
-          "blendedMosPct": 31.1
+          "byPeerMedianPe": 159.09,
+          "byPeerMedianPb": 208.49,
+          "byPeerMedianEvEbitda": 246.97,
+          "blendedPeerFairValue": 204.85,
+          "blendedUpsidePct": 44.3,
+          "blendedMosPct": 30.7
         }
       },
       "ivHistory": [
@@ -16650,7 +16650,7 @@
         },
         {
           "period": "9M 2026 TTM",
-          "sharePrice": 141.0,
+          "sharePrice": 142.0,
           "intrinsicValueScale": 1.0,
           "isIllustrative": false
         }
@@ -16756,10 +16756,6 @@
         ]
       },
       "priceHistory1Y": [
-        {
-          "date": "2025-11-28",
-          "close": 89.5
-        },
         {
           "date": "2025-12-01",
           "close": 90.0
@@ -17755,6 +17751,10 @@
         {
           "date": "2026-11-27",
           "close": 141.0
+        },
+        {
+          "date": "2026-11-30",
+          "close": 142.0
         }
       ]
     },
@@ -17909,13 +17909,13 @@
         "ebitTtmIsEstimate": true
       },
       "current": {
-        "asOfDate": "2026-11-27",
-        "price": 63.0,
-        "change1YPct": 27.02,
-        "marketCapM": 517.73,
-        "issuedMarketCapM": 526.48,
-        "effectiveMarketCapM": 517.73,
-        "enterpriseValueM": 543.64,
+        "asOfDate": "2026-11-30",
+        "price": 60.0,
+        "change1YPct": 20.97,
+        "marketCapM": 493.08,
+        "issuedMarketCapM": 501.41,
+        "effectiveMarketCapM": 493.08,
+        "enterpriseValueM": 518.99,
         "rawNetDebtM": 11.81,
         "operatingCashBufferM": 14.1,
         "netDebtM": 25.91,
@@ -17941,13 +17941,13 @@
         "bvps": 11.85,
         "dps": 1.2,
         "payoutRatioPct": 54.1,
-        "pe": 28.38,
+        "pe": 27.03,
         "peFy25": 23.79,
-        "pb": 5.32,
-        "evEbitda": 17.9,
-        "ps": 0.7,
-        "pFcf": 41.12,
-        "divYieldPct": 1.9,
+        "pb": 5.06,
+        "evEbitda": 17.09,
+        "ps": 0.67,
+        "pFcf": 39.16,
+        "divYieldPct": 2.0,
         "roePct": 18.75,
         "roaPct": 5.85,
         "roicPct": 15.51,
@@ -17961,7 +17961,7 @@
         "netIncomeCagrPct": 18.92,
         "equityCagrPct": 7.33,
         "dpsCagrPct": 13.11,
-        "priceCagrPct": 27.94,
+        "priceCagrPct": 27.32,
         "priceCagrStartYear": 2016
       },
       "history": [
@@ -18341,7 +18341,7 @@
           "sampleSizeN": 10,
           "sampleNote": "N=10 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 28.38,
+          "current": 27.03,
           "avg10y": 14.49,
           "median10y": 13.36,
           "min10y": 9.38,
@@ -18351,11 +18351,11 @@
           "std10y": 4.21,
           "upper1Sigma": 18.7,
           "lower1Sigma": 10.28,
-          "zScore": 3.3,
+          "zScore": 2.98,
           "percentile": 100.0,
           "rangePositionPct": 100.0,
-          "diffVsAvgPct": 95.9,
-          "diffVsMedianPct": 112.5,
+          "diffVsAvgPct": 86.5,
+          "diffVsMedianPct": 102.4,
           "series": [
             {
               "year": "2016",
@@ -18409,8 +18409,8 @@
             },
             {
               "year": "2026",
-              "value": 28.38,
-              "rawUnfiltered": 28.38
+              "value": 27.03,
+              "rawUnfiltered": 27.03
             }
           ]
         },
@@ -18418,7 +18418,7 @@
           "sampleSizeN": 10,
           "sampleNote": "N=10 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 5.32,
+          "current": 5.06,
           "avg10y": 1.97,
           "median10y": 1.78,
           "min10y": 0.9,
@@ -18428,11 +18428,11 @@
           "std10y": 1.03,
           "upper1Sigma": 2.99,
           "lower1Sigma": 0.94,
-          "zScore": 3.27,
+          "zScore": 3.01,
           "percentile": 100.0,
           "rangePositionPct": 100.0,
-          "diffVsAvgPct": 170.2,
-          "diffVsMedianPct": 198.9,
+          "diffVsAvgPct": 157.0,
+          "diffVsMedianPct": 184.3,
           "series": [
             {
               "year": "2016",
@@ -18486,7 +18486,7 @@
             },
             {
               "year": "2026",
-              "value": 5.32,
+              "value": 5.06,
               "rawUnfiltered": null
             }
           ]
@@ -18495,7 +18495,7 @@
           "sampleSizeN": 10,
           "sampleNote": "N=10 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 17.9,
+          "current": 17.09,
           "avg10y": 7.81,
           "median10y": 6.95,
           "min10y": 5.4,
@@ -18505,11 +18505,11 @@
           "std10y": 2.87,
           "upper1Sigma": 10.68,
           "lower1Sigma": 4.94,
-          "zScore": 3.52,
+          "zScore": 3.24,
           "percentile": 100.0,
           "rangePositionPct": 100.0,
-          "diffVsAvgPct": 129.2,
-          "diffVsMedianPct": 157.6,
+          "diffVsAvgPct": 118.9,
+          "diffVsMedianPct": 145.9,
           "series": [
             {
               "year": "2016",
@@ -18563,7 +18563,7 @@
             },
             {
               "year": "2026",
-              "value": 17.9,
+              "value": 17.09,
               "rawUnfiltered": null
             }
           ]
@@ -18572,7 +18572,7 @@
           "sampleSizeN": 10,
           "sampleNote": "N=10 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 0.7,
+          "current": 0.67,
           "avg10y": 0.3,
           "median10y": 0.28,
           "min10y": 0.2,
@@ -18582,11 +18582,11 @@
           "std10y": 0.11,
           "upper1Sigma": 0.41,
           "lower1Sigma": 0.19,
-          "zScore": 3.61,
+          "zScore": 3.34,
           "percentile": 100.0,
           "rangePositionPct": 100.0,
-          "diffVsAvgPct": 133.3,
-          "diffVsMedianPct": 154.5,
+          "diffVsAvgPct": 123.3,
+          "diffVsMedianPct": 143.6,
           "series": [
             {
               "year": "2016",
@@ -18640,7 +18640,7 @@
             },
             {
               "year": "2026",
-              "value": 0.7,
+              "value": 0.67,
               "rawUnfiltered": null
             }
           ]
@@ -18649,7 +18649,7 @@
           "sampleSizeN": 9,
           "sampleNote": "N=9 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 41.12,
+          "current": 39.16,
           "avg10y": 16.72,
           "median10y": 14.98,
           "min10y": 5.87,
@@ -18659,11 +18659,11 @@
           "std10y": 9.82,
           "upper1Sigma": 26.53,
           "lower1Sigma": 6.9,
-          "zScore": 2.49,
+          "zScore": 2.29,
           "percentile": 100.0,
           "rangePositionPct": 100.0,
-          "diffVsAvgPct": 146.0,
-          "diffVsMedianPct": 174.5,
+          "diffVsAvgPct": 134.3,
+          "diffVsMedianPct": 161.4,
           "series": [
             {
               "year": "2016",
@@ -18717,7 +18717,7 @@
             },
             {
               "year": "2026",
-              "value": 41.12,
+              "value": 39.16,
               "rawUnfiltered": null
             }
           ]
@@ -18726,7 +18726,7 @@
           "sampleSizeN": 10,
           "sampleNote": "N=10 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 1.9,
+          "current": 2.0,
           "avg10y": 5.3,
           "median10y": 5.9,
           "min10y": 2.35,
@@ -18736,11 +18736,11 @@
           "std10y": 1.33,
           "upper1Sigma": 6.62,
           "lower1Sigma": 3.97,
-          "zScore": -2.56,
+          "zScore": -2.48,
           "percentile": 0.0,
           "rangePositionPct": 0.0,
-          "diffVsAvgPct": -64.1,
-          "diffVsMedianPct": -67.8,
+          "diffVsAvgPct": -62.2,
+          "diffVsMedianPct": -66.1,
           "series": [
             {
               "year": "2016",
@@ -18794,7 +18794,7 @@
             },
             {
               "year": "2026",
-              "value": 1.9,
+              "value": 2.0,
               "rawUnfiltered": null
             }
           ]
@@ -18897,14 +18897,14 @@
             "ticker": "NEU.WA",
             "name": "NEUCA S.A. (Pharma Dist.)",
             "country": "Poljska (GPW)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 0.75,
-            "pe": 17.01,
-            "forwardPe": 13.46,
-            "pb": 2.97,
-            "evEbitda": 11.21,
-            "ps": 0.23,
+            "marketCapEurBn": 0.76,
+            "pe": 17.93,
+            "forwardPe": 13.75,
+            "pb": 2.92,
+            "evEbitda": 11.47,
+            "ps": 0.24,
             "divYieldPct": 2.47,
             "roePct": 15.3,
             "ebitdaMarginPct": 2.72
@@ -18913,13 +18913,13 @@
             "ticker": "GALE.SW",
             "name": "Galenica AG (Pharma Dist.)",
             "country": "Švica (SIX)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 4.87,
-            "pe": 27.68,
-            "forwardPe": 21.03,
-            "pb": 3.16,
-            "evEbitda": 21.68,
+            "marketCapEurBn": 4.85,
+            "pe": 27.6,
+            "forwardPe": 20.97,
+            "pb": 3.15,
+            "evEbitda": 21.63,
             "ps": 1.04,
             "divYieldPct": 2.79,
             "roePct": 11.4,
@@ -18929,13 +18929,13 @@
             "ticker": "RDC.DE",
             "name": "Redcare Pharmacy N.V.",
             "country": "Nemčija (XETRA)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 1.3,
+            "marketCapEurBn": 1.29,
             "pe": null,
-            "forwardPe": 47.72,
-            "pb": 2.82,
-            "evEbitda": 48.56,
+            "forwardPe": 47.54,
+            "pb": 2.81,
+            "evEbitda": 50.28,
             "ps": 0.39,
             "divYieldPct": 0.0,
             "roePct": -7.1,
@@ -18945,11 +18945,11 @@
             "ticker": "2607.HK",
             "name": "Shanghai Pharmaceuticals",
             "country": "Hongkong (HKEX)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 4.6,
-            "pe": 6.73,
-            "forwardPe": 5.6,
+            "marketCapEurBn": 4.63,
+            "pe": 6.74,
+            "forwardPe": 5.61,
             "pb": 0.42,
             "evEbitda": 6.16,
             "ps": 0.14,
@@ -18961,13 +18961,13 @@
             "ticker": "1099.HK",
             "name": "Sinopharm Group Co.",
             "country": "Hongkong (HKEX)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 6.16,
-            "pe": 6.68,
-            "forwardPe": 5.78,
-            "pb": 0.51,
-            "evEbitda": 7.44,
+            "marketCapEurBn": 6.19,
+            "pe": 6.69,
+            "forwardPe": 5.79,
+            "pb": 0.52,
+            "evEbitda": 7.45,
             "ps": 0.09,
             "divYieldPct": 4.7,
             "roePct": 8.0,
@@ -18977,66 +18977,66 @@
             "ticker": "ORNBV.HE",
             "name": "Orion Pharma Healthcare",
             "country": "Finska (Nasdaq Helsinki)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 14.19,
-            "pe": 21.6,
-            "forwardPe": 20.02,
-            "pb": 10.15,
-            "evEbitda": 16.21,
-            "ps": 6.52,
+            "marketCapEurBn": 13.88,
+            "pe": 21.12,
+            "forwardPe": 19.57,
+            "pb": 9.92,
+            "evEbitda": 16.02,
+            "ps": 6.37,
             "divYieldPct": 1.79,
             "roePct": 54.5,
             "ebitdaMarginPct": 40.63
           }
         ],
         "peerAverage": {
-          "pe": 15.94,
-          "forwardPe": 18.93,
-          "pb": 3.34,
-          "evEbitda": 18.54,
-          "ps": 1.4,
+          "pe": 16.02,
+          "forwardPe": 18.87,
+          "pb": 3.29,
+          "evEbitda": 18.84,
+          "ps": 1.38,
           "divYieldPct": 3.31,
           "roePct": 19.32,
           "ebitdaMarginPct": 9.57
         },
         "peerMedian": {
-          "pe": 17.01,
-          "forwardPe": 16.74,
-          "pb": 2.9,
-          "evEbitda": 13.71,
-          "ps": 0.31,
+          "pe": 17.93,
+          "forwardPe": 16.66,
+          "pb": 2.87,
+          "evEbitda": 13.75,
+          "ps": 0.32,
           "divYieldPct": 2.79,
           "roePct": 11.4,
           "ebitdaMarginPct": 3.58
         },
         "premiumVsPeerMedianPct": {
-          "pe": 66.8,
-          "forwardPe": 69.5,
-          "pb": 83.4,
-          "evEbitda": 30.6,
-          "ps": 125.8,
-          "divYieldPct": -31.9,
+          "pe": 50.8,
+          "forwardPe": 62.2,
+          "pb": 76.3,
+          "evEbitda": 24.3,
+          "ps": 109.4,
+          "divYieldPct": -28.3,
           "roePct": 64.5,
           "ebitdaMarginPct": 14.5
         },
         "premiumVsPeerAvgPct": {
-          "pe": 78.0,
-          "forwardPe": 49.9,
-          "pb": 59.3,
-          "evEbitda": -3.5,
-          "ps": -50.0,
-          "divYieldPct": -42.6,
+          "pe": 68.7,
+          "forwardPe": 43.2,
+          "pb": 53.8,
+          "evEbitda": -9.3,
+          "ps": -51.4,
+          "divYieldPct": -39.6,
           "roePct": -3.0,
           "ebitdaMarginPct": -57.2
         },
         "impliedPrices": {
-          "byPeerMedianPe": 37.76,
-          "byPeerMedianPb": 34.34,
-          "byPeerMedianEvEbitda": 48.25,
-          "blendedPeerFairValue": 40.12,
-          "blendedUpsidePct": -36.3,
-          "blendedMosPct": -57.0
+          "byPeerMedianPe": 39.8,
+          "byPeerMedianPb": 34.03,
+          "byPeerMedianEvEbitda": 48.27,
+          "blendedPeerFairValue": 40.7,
+          "blendedUpsidePct": -32.2,
+          "blendedMosPct": -47.4
         }
       },
       "ivHistory": [
@@ -19066,7 +19066,7 @@
         },
         {
           "period": "9M 2026 TTM",
-          "sharePrice": 63.0,
+          "sharePrice": 60.0,
           "intrinsicValueScale": 1.0,
           "isIllustrative": false
         }
@@ -19134,10 +19134,6 @@
         ]
       },
       "priceHistory1Y": [
-        {
-          "date": "2025-11-28",
-          "close": 49.6
-        },
         {
           "date": "2025-12-01",
           "close": 49.6
@@ -20133,6 +20129,10 @@
         {
           "date": "2026-11-27",
           "close": 63.0
+        },
+        {
+          "date": "2026-11-30",
+          "close": 60.0
         }
       ]
     },
@@ -20287,13 +20287,13 @@
         "ebitTtmIsEstimate": true
       },
       "current": {
-        "asOfDate": "2026-11-27",
-        "price": 27.1,
-        "change1YPct": -16.62,
-        "marketCapM": 210.84,
-        "issuedMarketCapM": 218.96,
-        "effectiveMarketCapM": 210.84,
-        "enterpriseValueM": 195.69,
+        "asOfDate": "2026-11-30",
+        "price": 27.0,
+        "change1YPct": -16.15,
+        "marketCapM": 210.06,
+        "issuedMarketCapM": 218.15,
+        "effectiveMarketCapM": 210.06,
+        "enterpriseValueM": 194.91,
         "rawNetDebtM": -19.06,
         "operatingCashBufferM": 3.91,
         "netDebtM": -15.15,
@@ -20319,13 +20319,13 @@
         "bvps": 28.21,
         "dps": 1.8,
         "payoutRatioPct": 81.4,
-        "pe": 12.26,
+        "pe": 12.22,
         "peFy25": 12.6,
         "pb": 0.96,
-        "evEbitda": 6.23,
-        "ps": 1.08,
-        "pFcf": 20.12,
-        "divYieldPct": 6.64,
+        "evEbitda": 6.2,
+        "ps": 1.07,
+        "pFcf": 20.04,
+        "divYieldPct": 6.67,
         "roePct": 7.82,
         "roaPct": 6.84,
         "roicPct": 8.41,
@@ -20339,7 +20339,7 @@
         "netIncomeCagrPct": 5.96,
         "equityCagrPct": 4.27,
         "dpsCagrPct": 7.18,
-        "priceCagrPct": 5.28,
+        "priceCagrPct": 5.24,
         "priceCagrStartYear": 2016
       },
       "history": [
@@ -20719,7 +20719,7 @@
           "sampleSizeN": 10,
           "sampleNote": "N=10 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 12.26,
+          "current": 12.22,
           "avg10y": 8.22,
           "median10y": 7.04,
           "min10y": 4.12,
@@ -20729,11 +20729,11 @@
           "std10y": 3.41,
           "upper1Sigma": 11.63,
           "lower1Sigma": 4.81,
-          "zScore": 1.18,
+          "zScore": 1.17,
           "percentile": 70.0,
-          "rangePositionPct": 92.1,
-          "diffVsAvgPct": 49.1,
-          "diffVsMedianPct": 74.0,
+          "rangePositionPct": 91.6,
+          "diffVsAvgPct": 48.6,
+          "diffVsMedianPct": 73.5,
           "series": [
             {
               "year": "2016",
@@ -20787,8 +20787,8 @@
             },
             {
               "year": "2026",
-              "value": 12.26,
-              "rawUnfiltered": 12.26
+              "value": 12.22,
+              "rawUnfiltered": 12.22
             }
           ]
         },
@@ -20873,7 +20873,7 @@
           "sampleSizeN": 10,
           "sampleNote": "N=10 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 6.23,
+          "current": 6.2,
           "avg10y": 3.7,
           "median10y": 3.12,
           "min10y": 2.05,
@@ -20883,11 +20883,11 @@
           "std10y": 1.51,
           "upper1Sigma": 5.21,
           "lower1Sigma": 2.19,
-          "zScore": 1.67,
+          "zScore": 1.66,
           "percentile": 90.0,
-          "rangePositionPct": 99.3,
-          "diffVsAvgPct": 68.3,
-          "diffVsMedianPct": 100.0,
+          "rangePositionPct": 98.6,
+          "diffVsAvgPct": 67.5,
+          "diffVsMedianPct": 99.0,
           "series": [
             {
               "year": "2016",
@@ -20941,7 +20941,7 @@
             },
             {
               "year": "2026",
-              "value": 6.23,
+              "value": 6.2,
               "rawUnfiltered": null
             }
           ]
@@ -20950,7 +20950,7 @@
           "sampleSizeN": 10,
           "sampleNote": "N=10 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 1.08,
+          "current": 1.07,
           "avg10y": 0.92,
           "median10y": 0.88,
           "min10y": 0.74,
@@ -20960,11 +20960,11 @@
           "std10y": 0.15,
           "upper1Sigma": 1.07,
           "lower1Sigma": 0.77,
-          "zScore": 1.05,
-          "percentile": 85.0,
-          "rangePositionPct": 69.4,
-          "diffVsAvgPct": 17.5,
-          "diffVsMedianPct": 23.4,
+          "zScore": 0.98,
+          "percentile": 80.0,
+          "rangePositionPct": 67.3,
+          "diffVsAvgPct": 16.4,
+          "diffVsMedianPct": 22.3,
           "series": [
             {
               "year": "2016",
@@ -21018,7 +21018,7 @@
             },
             {
               "year": "2026",
-              "value": 1.08,
+              "value": 1.07,
               "rawUnfiltered": null
             }
           ]
@@ -21027,7 +21027,7 @@
           "sampleSizeN": 10,
           "sampleNote": "N=10 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 20.12,
+          "current": 20.04,
           "avg10y": 13.36,
           "median10y": 7.42,
           "min10y": 5.13,
@@ -21037,11 +21037,11 @@
           "std10y": 12.72,
           "upper1Sigma": 26.09,
           "lower1Sigma": 0.64,
-          "zScore": 0.53,
-          "percentile": 90.0,
-          "rangePositionPct": 36.3,
-          "diffVsAvgPct": 50.6,
-          "diffVsMedianPct": 171.2,
+          "zScore": 0.52,
+          "percentile": 80.0,
+          "rangePositionPct": 36.1,
+          "diffVsAvgPct": 50.0,
+          "diffVsMedianPct": 170.1,
           "series": [
             {
               "year": "2016",
@@ -21095,7 +21095,7 @@
             },
             {
               "year": "2026",
-              "value": 20.12,
+              "value": 20.04,
               "rawUnfiltered": null
             }
           ]
@@ -21104,7 +21104,7 @@
           "sampleSizeN": 10,
           "sampleNote": "N=10 letnih točk (vzorec ≤10 let)",
           "excludedOutliers": [],
-          "current": 6.64,
+          "current": 6.67,
           "avg10y": 10.45,
           "median10y": 10.5,
           "min10y": 5.56,
@@ -21114,11 +21114,11 @@
           "std10y": 3.54,
           "upper1Sigma": 13.98,
           "lower1Sigma": 6.91,
-          "zScore": -1.08,
+          "zScore": -1.07,
           "percentile": 20.0,
-          "rangePositionPct": 11.3,
-          "diffVsAvgPct": -36.4,
-          "diffVsMedianPct": -36.7,
+          "rangePositionPct": 11.6,
+          "diffVsAvgPct": -36.1,
+          "diffVsMedianPct": -36.4,
           "series": [
             {
               "year": "2016",
@@ -21172,7 +21172,7 @@
             },
             {
               "year": "2026",
-              "value": 6.64,
+              "value": 6.67,
               "rawUnfiltered": null
             }
           ]
@@ -21275,14 +21275,14 @@
             "ticker": "KRO",
             "name": "Kronos Worldwide, Inc. (TiO2)",
             "country": "ZDA (NYSE)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 0.82,
+            "marketCapEurBn": 0.83,
             "pe": null,
-            "forwardPe": 12.63,
-            "pb": 1.14,
-            "evEbitda": 12.51,
-            "ps": 0.44,
+            "forwardPe": 12.79,
+            "pb": 1.15,
+            "evEbitda": 12.78,
+            "ps": 0.45,
             "divYieldPct": 2.81,
             "roePct": -4.7,
             "ebitdaMarginPct": 5.47
@@ -21291,14 +21291,14 @@
             "ticker": "TROX",
             "name": "Tronox Holdings plc (TiO2)",
             "country": "ZDA / UK (NYSE)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 0.34,
+            "marketCapEurBn": 0.33,
             "pe": null,
             "forwardPe": null,
-            "pb": 0.34,
-            "evEbitda": 18.11,
-            "ps": 0.12,
+            "pb": 0.32,
+            "evEbitda": 18.36,
+            "ps": 0.11,
             "divYieldPct": 13.79,
             "roePct": -40.0,
             "ebitdaMarginPct": 6.37
@@ -21307,14 +21307,14 @@
             "ticker": "CC",
             "name": "The Chemours Company (TiO2)",
             "country": "ZDA (NYSE)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 1.62,
+            "marketCapEurBn": 1.67,
             "pe": null,
-            "forwardPe": 6.85,
-            "pb": 11.47,
-            "evEbitda": 10.47,
-            "ps": 0.3,
+            "forwardPe": 6.99,
+            "pb": 11.7,
+            "evEbitda": 10.6,
+            "ps": 0.31,
             "divYieldPct": 3.22,
             "roePct": -68.0,
             "ebitdaMarginPct": 8.35
@@ -21323,13 +21323,13 @@
             "ticker": "HUN",
             "name": "Huntsman Corporation (Pigments)",
             "country": "ZDA (NYSE)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 1.52,
+            "marketCapEurBn": 1.5,
             "pe": null,
-            "forwardPe": 75.16,
-            "pb": 0.62,
-            "evEbitda": 12.48,
+            "forwardPe": 73.93,
+            "pb": 0.61,
+            "evEbitda": 12.58,
             "ps": 0.27,
             "divYieldPct": 4.19,
             "roePct": -3.6,
@@ -21339,13 +21339,13 @@
             "ticker": "SOLB.BR",
             "name": "Solvay S.A.",
             "country": "Belgija (Euronext)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
             "marketCapEurBn": 2.46,
-            "pe": 71.21,
-            "forwardPe": 10.46,
-            "pb": 2.02,
-            "evEbitda": 9.16,
+            "pe": 71.27,
+            "forwardPe": 10.47,
+            "pb": 2.03,
+            "evEbitda": 9.15,
             "ps": 0.54,
             "divYieldPct": 10.27,
             "roePct": 3.3,
@@ -21355,13 +21355,13 @@
             "ticker": "AKE.PA",
             "name": "Arkema S.A. (Coatings)",
             "country": "Francija (Euronext)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 4.18,
-            "pe": 99.45,
-            "forwardPe": 11.11,
+            "marketCapEurBn": 4.15,
+            "pe": 96.79,
+            "forwardPe": 11.01,
             "pb": 0.67,
-            "evEbitda": 6.14,
+            "evEbitda": 6.13,
             "ps": 0.46,
             "divYieldPct": 6.64,
             "roePct": 1.2,
@@ -21371,14 +21371,14 @@
             "ticker": "EVK.DE",
             "name": "Evonik Industries AG",
             "country": "Nemčija (XETRA)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 8.58,
-            "pe": 49.76,
-            "forwardPe": 11.98,
-            "pb": 1.11,
-            "evEbitda": 7.83,
-            "ps": 0.59,
+            "marketCapEurBn": 8.69,
+            "pe": 50.41,
+            "forwardPe": 12.13,
+            "pb": 1.12,
+            "evEbitda": 7.76,
+            "ps": 0.6,
             "divYieldPct": 5.46,
             "roePct": 2.2,
             "ebitdaMarginPct": 10.95
@@ -21387,66 +21387,66 @@
             "ticker": "BAS.DE",
             "name": "BASF SE",
             "country": "Nemčija (XETRA)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 43.51,
-            "pe": 22.46,
-            "forwardPe": 15.99,
-            "pb": 1.18,
-            "evEbitda": 10.01,
-            "ps": 0.68,
+            "marketCapEurBn": 45.12,
+            "pe": 22.68,
+            "forwardPe": 16.13,
+            "pb": 1.2,
+            "evEbitda": 10.07,
+            "ps": 0.71,
             "divYieldPct": 4.56,
             "roePct": 6.1,
             "ebitdaMarginPct": 9.84
           }
         ],
         "peerAverage": {
-          "pe": 60.72,
-          "forwardPe": 20.6,
-          "pb": 2.32,
-          "evEbitda": 10.84,
-          "ps": 0.42,
+          "pe": 60.29,
+          "forwardPe": 20.49,
+          "pb": 2.35,
+          "evEbitda": 10.93,
+          "ps": 0.43,
           "divYieldPct": 6.37,
           "roePct": 3.2,
           "ebitdaMarginPct": 8.67
         },
         "peerMedian": {
-          "pe": 60.48,
-          "forwardPe": 11.98,
-          "pb": 1.12,
-          "evEbitda": 10.24,
-          "ps": 0.45,
+          "pe": 60.84,
+          "forwardPe": 12.13,
+          "pb": 1.14,
+          "evEbitda": 10.34,
+          "ps": 0.46,
           "divYieldPct": 5.01,
           "roePct": 2.75,
           "ebitdaMarginPct": 9.09
         },
         "premiumVsPeerMedianPct": {
-          "pe": -79.7,
-          "forwardPe": 2.3,
-          "pb": -14.3,
-          "evEbitda": -39.2,
-          "ps": 140.0,
-          "divYieldPct": 32.5,
+          "pe": -79.9,
+          "forwardPe": 0.7,
+          "pb": -15.8,
+          "evEbitda": -40.0,
+          "ps": 132.6,
+          "divYieldPct": 33.1,
           "roePct": 184.4,
           "ebitdaMarginPct": 76.8
         },
         "premiumVsPeerAvgPct": {
-          "pe": -79.8,
-          "forwardPe": -40.5,
-          "pb": -58.6,
-          "evEbitda": -42.5,
-          "ps": 157.1,
-          "divYieldPct": 4.2,
+          "pe": -79.7,
+          "forwardPe": -40.4,
+          "pb": -59.1,
+          "evEbitda": -43.3,
+          "ps": 148.8,
+          "divYieldPct": 4.7,
           "roePct": 144.4,
           "ebitdaMarginPct": 85.4
         },
         "impliedPrices": {
-          "byPeerMedianPe": 133.69,
-          "byPeerMedianPb": 31.62,
-          "byPeerMedianEvEbitda": 44.54,
-          "blendedPeerFairValue": 69.95,
-          "blendedUpsidePct": 158.1,
-          "blendedMosPct": 61.3
+          "byPeerMedianPe": 134.43,
+          "byPeerMedianPb": 32.06,
+          "byPeerMedianEvEbitda": 45.03,
+          "blendedPeerFairValue": 70.51,
+          "blendedUpsidePct": 161.1,
+          "blendedMosPct": 61.7
         }
       },
       "ivHistory": [
@@ -21476,7 +21476,7 @@
         },
         {
           "period": "9M 2026 TTM",
-          "sharePrice": 27.1,
+          "sharePrice": 27.0,
           "intrinsicValueScale": 1.0,
           "isIllustrative": false
         }
@@ -21612,10 +21612,6 @@
         ]
       },
       "priceHistory1Y": [
-        {
-          "date": "2025-11-28",
-          "close": 32.5
-        },
         {
           "date": "2025-12-01",
           "close": 32.2
@@ -22611,6 +22607,10 @@
         {
           "date": "2026-11-27",
           "close": 27.1
+        },
+        {
+          "date": "2026-11-30",
+          "close": 27.0
         }
       ]
     },
@@ -22768,13 +22768,13 @@
         "ebitTtmIsEstimate": false
       },
       "current": {
-        "asOfDate": "2026-11-27",
-        "price": 1.31,
-        "change1YPct": -83.6,
-        "marketCapM": 96.43,
-        "issuedMarketCapM": 96.43,
-        "effectiveMarketCapM": 96.43,
-        "enterpriseValueM": 96.43,
+        "asOfDate": "2026-11-30",
+        "price": 1.24,
+        "change1YPct": -84.5,
+        "marketCapM": 91.14,
+        "issuedMarketCapM": 91.14,
+        "effectiveMarketCapM": 91.14,
+        "enterpriseValueM": 91.14,
         "rawNetDebtM": 0.0,
         "operatingCashBufferM": 0.0,
         "netDebtM": 0.0,
@@ -22802,9 +22802,9 @@
         "payoutRatioPct": 0.0,
         "pe": null,
         "peFy25": null,
-        "pb": 1.25,
+        "pb": 1.18,
         "evEbitda": null,
-        "ps": 2.85,
+        "ps": 2.69,
         "pFcf": null,
         "divYieldPct": 0.0,
         "roePct": -1.52,
@@ -23290,7 +23290,7 @@
           "excludedOutliers": [
             "2016–2025: ni podatka (pred uvrstitvijo na LJSE 4. 3. 2026)"
           ],
-          "current": 1.25,
+          "current": 1.18,
           "avg10y": null,
           "median10y": null,
           "min10y": null,
@@ -23358,7 +23358,7 @@
             },
             {
               "year": "2026",
-              "value": 1.25,
+              "value": 1.18,
               "rawUnfiltered": null
             }
           ]
@@ -23448,7 +23448,7 @@
           "excludedOutliers": [
             "2016–2025: ni podatka (pred uvrstitvijo na LJSE 4. 3. 2026)"
           ],
-          "current": 2.85,
+          "current": 2.69,
           "avg10y": null,
           "median10y": null,
           "min10y": null,
@@ -23516,7 +23516,7 @@
             },
             {
               "year": "2026",
-              "value": 2.85,
+              "value": 2.69,
               "rawUnfiltered": null
             }
           ]
@@ -23777,14 +23777,14 @@
             "ticker": "PZU.WA",
             "name": "PZU Group S.A.",
             "country": "Poljska (GPW)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 13.3,
-            "pe": 10.02,
-            "forwardPe": 10.94,
+            "marketCapEurBn": 13.36,
+            "pe": 10.04,
+            "forwardPe": 10.97,
             "pb": 1.67,
             "evEbitda": 3.63,
-            "ps": 0.95,
+            "ps": 0.96,
             "divYieldPct": 6.51,
             "roePct": 17.3,
             "ebitdaMarginPct": 38.95
@@ -23793,14 +23793,14 @@
             "ticker": "VIG.VI",
             "name": "Vienna Insurance Group AG",
             "country": "Avstrija (WBAG)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 9.31,
-            "pe": 6.63,
-            "forwardPe": 8.95,
-            "pb": 1.28,
+            "marketCapEurBn": 10.05,
+            "pe": 7.28,
+            "forwardPe": 9.68,
+            "pb": 1.41,
             "evEbitda": null,
-            "ps": 0.65,
+            "ps": 0.7,
             "divYieldPct": 2.35,
             "roePct": 12.9,
             "ebitdaMarginPct": 13.02
@@ -23809,14 +23809,14 @@
             "ticker": "UQA.VI",
             "name": "UNIQA Insurance Group AG",
             "country": "Avstrija (WBAG)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 5.83,
-            "pe": 13.0,
-            "forwardPe": 11.55,
-            "pb": 1.78,
-            "evEbitda": 12.95,
-            "ps": 0.72,
+            "marketCapEurBn": 6.09,
+            "pe": 13.59,
+            "forwardPe": 12.07,
+            "pb": 1.99,
+            "evEbitda": 13.23,
+            "ps": 0.76,
             "divYieldPct": 3.9,
             "roePct": 14.2,
             "ebitdaMarginPct": 6.63
@@ -23825,13 +23825,13 @@
             "ticker": "G.MI",
             "name": "Assicurazioni Generali S.p.A.",
             "country": "Italija (Borsa Italiana)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 66.3,
-            "pe": 14.68,
-            "forwardPe": 12.81,
-            "pb": 2.08,
-            "evEbitda": 12.68,
+            "marketCapEurBn": 66.44,
+            "pe": 15.01,
+            "forwardPe": 12.85,
+            "pb": 2.09,
+            "evEbitda": 12.8,
             "ps": 1.12,
             "divYieldPct": 3.78,
             "roePct": 15.1,
@@ -23841,14 +23841,14 @@
             "ticker": "ALV.DE",
             "name": "Allianz SE",
             "country": "Nemčija (XETRA)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 173.31,
-            "pe": 15.18,
-            "forwardPe": 13.76,
-            "pb": 2.86,
-            "evEbitda": 7.5,
-            "ps": 1.45,
+            "marketCapEurBn": 174.58,
+            "pe": 15.29,
+            "forwardPe": 13.86,
+            "pb": 2.88,
+            "evEbitda": 7.58,
+            "ps": 1.46,
             "divYieldPct": 3.78,
             "roePct": 19.4,
             "ebitdaMarginPct": 16.7
@@ -23857,14 +23857,14 @@
             "ticker": "UNI.MI",
             "name": "Unipol Gruppo S.p.A.",
             "country": "Italija (Borsa Italiana)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 18.9,
-            "pe": 11.05,
-            "forwardPe": 12.16,
-            "pb": 1.83,
-            "evEbitda": 6.21,
-            "ps": 1.62,
+            "marketCapEurBn": 19.01,
+            "pe": 11.11,
+            "forwardPe": 12.22,
+            "pb": 1.84,
+            "evEbitda": 6.37,
+            "ps": 1.63,
             "divYieldPct": 4.44,
             "roePct": null,
             "ebitdaMarginPct": 28.7
@@ -23873,13 +23873,13 @@
             "ticker": "MAP.MC",
             "name": "Mapfre S.A.",
             "country": "Španija (BME)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 12.44,
-            "pe": 10.67,
-            "forwardPe": 9.59,
+            "marketCapEurBn": 12.5,
+            "pe": 10.72,
+            "forwardPe": 9.64,
             "pb": 1.32,
-            "evEbitda": 3.68,
+            "evEbitda": 3.72,
             "ps": 0.4,
             "divYieldPct": 4.42,
             "roePct": 18.4,
@@ -23889,34 +23889,34 @@
             "ticker": "NN.AS",
             "name": "NN Group N.V.",
             "country": "Nizozemska (Euronext)",
-            "asOf": "2026-11-27",
+            "asOf": "2026-11-30",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 20.54,
-            "pe": 11.73,
-            "forwardPe": 8.91,
+            "marketCapEurBn": 20.62,
+            "pe": 11.78,
+            "forwardPe": 8.94,
             "pb": 0.99,
             "evEbitda": null,
-            "ps": 1.46,
+            "ps": 1.47,
             "divYieldPct": 5.26,
             "roePct": 8.8,
             "ebitdaMarginPct": 35.84
           }
         ],
         "peerAverage": {
-          "pe": 11.62,
-          "forwardPe": 11.08,
-          "pb": 1.73,
-          "evEbitda": 7.77,
-          "ps": 1.05,
+          "pe": 11.85,
+          "forwardPe": 11.28,
+          "pb": 1.77,
+          "evEbitda": 7.89,
+          "ps": 1.06,
           "divYieldPct": 4.3,
           "roePct": 15.16,
           "ebitdaMarginPct": 20.73
         },
         "peerMedian": {
-          "pe": 11.39,
-          "forwardPe": 11.25,
-          "pb": 1.73,
-          "evEbitda": 6.86,
+          "pe": 11.45,
+          "forwardPe": 11.52,
+          "pb": 1.75,
+          "evEbitda": 6.97,
           "ps": 1.04,
           "divYieldPct": 4.16,
           "roePct": 15.1,
@@ -23925,9 +23925,9 @@
         "premiumVsPeerMedianPct": {
           "pe": null,
           "forwardPe": null,
-          "pb": -27.7,
+          "pb": -32.6,
           "evEbitda": null,
-          "ps": 174.0,
+          "ps": 158.7,
           "divYieldPct": -100.0,
           "roePct": -110.1,
           "ebitdaMarginPct": null
@@ -23935,18 +23935,18 @@
         "premiumVsPeerAvgPct": {
           "pe": null,
           "forwardPe": null,
-          "pb": -27.7,
+          "pb": -33.3,
           "evEbitda": null,
-          "ps": 171.4,
+          "ps": 153.8,
           "divYieldPct": -100.0,
           "roePct": -110.0,
           "ebitdaMarginPct": null
         },
         "impliedPrices": {
-          "byPeerMedianPb": 1.81,
-          "blendedPeerFairValue": 1.81,
-          "blendedUpsidePct": 38.2,
-          "blendedMosPct": 27.6
+          "byPeerMedianPb": 1.84,
+          "blendedPeerFairValue": 1.84,
+          "blendedUpsidePct": 48.4,
+          "blendedMosPct": 32.6
         }
       },
       "ivHistory": [
@@ -23976,7 +23976,7 @@
         },
         {
           "period": "9M 2026 TTM",
-          "sharePrice": 1.31,
+          "sharePrice": 1.24,
           "intrinsicValueScale": 1.0,
           "isIllustrative": false
         }
@@ -24801,6 +24801,10 @@
         {
           "date": "2026-11-27",
           "close": 1.312
+        },
+        {
+          "date": "2026-11-30",
+          "close": 1.24
         }
       ]
     }
