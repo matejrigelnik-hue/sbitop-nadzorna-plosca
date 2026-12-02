@@ -824,5 +824,51 @@
         "baseCashFlowM": -1.17
       }
     }
+  },
+  {
+    "timestamp": "2026-12-02T05:44:59Z",
+    "marketDate": "2026-12-01",
+    "companies": {
+      "KRKG": {
+        "price": 248.0,
+        "baseCashFlowM": 313.97
+      },
+      "NLBR": {
+        "price": 210.0,
+        "baseCashFlowM": 524.79
+      },
+      "PETG": {
+        "price": 52.8,
+        "baseCashFlowM": 105.43
+      },
+      "ZVTG": {
+        "price": 67.6,
+        "baseCashFlowM": 137.21
+      },
+      "LKPG": {
+        "price": 108.0,
+        "baseCashFlowM": 28.94
+      },
+      "POSR": {
+        "price": 77.0,
+        "baseCashFlowM": 123.55
+      },
+      "TLSG": {
+        "price": 141.0,
+        "baseCashFlowM": 58.57
+      },
+      "SALR": {
+        "price": 62.5,
+        "baseCashFlowM": 12.59
+      },
+      "CICG": {
+        "price": 27.0,
+        "baseCashFlowM": 10.48
+      },
+      "VZZR": {
+        "price": 1.3,
+        "baseCashFlowM": -1.17
+      }
+    }
   }
 ]
