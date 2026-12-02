@@ -2,8 +2,10 @@ name: Samodejna dnevna osvežitev tečajev in validacija SBI TOP (LJSE & Yahoo F
 
 on:
   schedule:
-    # Samodejna osvežitev vsako uro med in po trgovanju na LJSE (09:15–18:15 CET / 10:15–19:15 CEST, ponedeljek–petek)
-    - cron: '15 8-17 * * 1-5'
+    # 1. Zanesljiv zagon takoj po zaprtju LJSE (14:47 UTC = 15:47 CET / 16:47 CEST, pon–pet)
+    - cron: '47 14 * * 1-5'
+    # 2. Rezervni večerni zagon po končnem obračunu tečajnice (16:23 UTC = 17:23 CET / 18:23 CEST, pon–pet)
+    - cron: '23 16 * * 1-5'
   workflow_dispatch:
   push:
     paths:
@@ -11,6 +13,10 @@ on:
 
 permissions:
   contents: write
+
+concurrency:
+  group: sbitop-daily-refresh
+  cancel-in-progress: false
 
 jobs:
   daily-price-refresh-and-validate:

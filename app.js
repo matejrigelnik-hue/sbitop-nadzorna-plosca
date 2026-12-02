@@ -16,7 +16,7 @@
 (function () {
   "use strict";
 
-  const DATA = window.SBITOP_DATA;
+  let DATA = window.SBITOP_DATA;
   if (!DATA || !DATA.companies) {
     console.error("Manjka window.SBITOP_DATA!");
     return;
@@ -3184,4 +3184,20 @@
   bindEvents();
   selectCompany(selectedTicker, true);
   setView(activeView);
+
+  // Always fetch latest sbitop_data.json bypassing browser cache when hosted over HTTP(S)
+  if (typeof fetch === "function" && window.location && /^https?:/.test(window.location.protocol || "")) {
+    fetch(`data/sbitop_data.json?t=${Date.now()}`, { cache: "no-store" })
+      .then((resp) => (resp.ok ? resp.json() : null))
+      .then((freshData) => {
+        if (freshData && freshData.companies && freshData.generatedAt !== DATA.generatedAt) {
+          DATA = freshData;
+          window.SBITOP_DATA = freshData;
+          selectCompany(selectedTicker, false);
+        }
+      })
+      .catch(() => {
+        // Keep bundled window.SBITOP_DATA if offline
+      });
+  }
 })();

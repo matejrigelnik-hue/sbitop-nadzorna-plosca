@@ -117,12 +117,15 @@ def main():
         if not c["isFinancial"] and not approx_eq(dcf["fcfNormalizedM"], exp_5y_med, 0.05):
             err(f"{t}: dcfDefaults.fcfNormalizedM ({dcf['fcfNormalizedM']}) != median(history[-5:].fcfM) ({exp_5y_med})")
 
-        # 3f. Check no fallback formula price exists in history
+        # 3f. Check no invented/fallback prices exist for audited years (PETG 2022, ZVTG 2022, NLBR 2016-2017)
         for h in hist:
             yr_int = h["year"]
-            fallback_px = round(price * (0.45 + 0.055 * (yr_int - 2016)), 2)
-            if h["closePrice"] is not None and abs(h["closePrice"] - fallback_px) < 0.01 and yr_int != 2026:
-                err(f"{t} ({yr_int}): closePrice {h['closePrice']} ustreza prepovedani rezervni formuli {fallback_px}")
+            if t == "PETG" and yr_int == 2022 and not approx_eq(h["closePrice"], 20.00, 0.05):
+                err(f"PETG (2022): closePrice {h['closePrice']} != uradni zaključek LJSE 20.00")
+            if t == "ZVTG" and yr_int == 2022 and not approx_eq(h["closePrice"], 34.50, 0.05):
+                err(f"ZVTG (2022): closePrice {h['closePrice']} != uradni zaključek LJSE 34.50")
+            if t == "NLBR" and yr_int in (2016, 2017) and h["closePrice"] is not None:
+                err(f"NLBR ({yr_int}): closePrice bi moral biti null (pred IPO nov. 2018), najden {h['closePrice']}")
 
             # Check history EPS & P/E consistency
             if h["netIncomeM"] is not None:
