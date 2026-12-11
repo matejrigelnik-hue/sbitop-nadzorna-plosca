@@ -1,47 +1,5 @@
 [
   {
-    "timestamp": "2026-11-22T15:48:47Z",
-    "marketDate": "2026-11-20",
-    "companies": {
-      "KRKG": {
-        "price": 248.0,
-        "baseCashFlowM": 313.97
-      },
-      "NLBR": {
-        "price": 212.0,
-        "baseCashFlowM": 524.79
-      },
-      "PETG": {
-        "price": 55.0,
-        "baseCashFlowM": 105.43
-      },
-      "ZVTG": {
-        "price": 68.6,
-        "baseCashFlowM": 137.21
-      },
-      "LKPG": {
-        "price": 109.0,
-        "baseCashFlowM": 28.94
-      },
-      "POSR": {
-        "price": 78.8,
-        "baseCashFlowM": 123.55
-      },
-      "TLSG": {
-        "price": 143.0,
-        "baseCashFlowM": 58.57
-      },
-      "SALR": {
-        "price": 59.0,
-        "baseCashFlowM": 12.59
-      },
-      "CICG": {
-        "price": 27.3,
-        "baseCashFlowM": 10.48
-      }
-    }
-  },
-  {
     "timestamp": "2026-11-22T15:50:10Z",
     "marketDate": "2026-11-20",
     "companies": {
@@ -1299,6 +1257,52 @@
   },
   {
     "timestamp": "2026-12-11T07:21:06Z",
+    "marketDate": "2026-12-11",
+    "companies": {
+      "KRKG": {
+        "price": 247.5,
+        "baseCashFlowM": 313.97
+      },
+      "NLBR": {
+        "price": 209.0,
+        "baseCashFlowM": 524.79
+      },
+      "PETG": {
+        "price": 57.2,
+        "baseCashFlowM": 105.43
+      },
+      "ZVTG": {
+        "price": 68.8,
+        "baseCashFlowM": 137.21
+      },
+      "LKPG": {
+        "price": 107.5,
+        "baseCashFlowM": 28.94
+      },
+      "POSR": {
+        "price": 76.0,
+        "baseCashFlowM": 123.55
+      },
+      "TLSG": {
+        "price": 142.0,
+        "baseCashFlowM": 58.57
+      },
+      "SALR": {
+        "price": 60.0,
+        "baseCashFlowM": 12.59
+      },
+      "CICG": {
+        "price": 26.6,
+        "baseCashFlowM": 10.48
+      },
+      "VZZR": {
+        "price": 1.26,
+        "baseCashFlowM": -1.17
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-11T08:07:30Z",
     "marketDate": "2026-12-11",
     "companies": {
       "KRKG": {
