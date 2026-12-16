@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-16T07:13:07Z",
+  "generatedAt": "2026-12-16T07:44:25Z",
   "lastCheckedAt": "16. 12. 2026",
-  "lastCheckedAtIso": "2026-12-16T07:13:07Z",
-  "asOfDate": "15. 12. 2026",
-  "marketDate": "2026-12-15",
+  "lastCheckedAtIso": "2026-12-16T07:44:25Z",
+  "asOfDate": "16. 12. 2026",
+  "marketDate": "2026-12-16",
   "exchange": "Ljubljanska borza (LJSE)",
   "dataSources": {
     "financialStatements": "Revidirana letna (2016–2025) in medletna (H1 & 9M 2026) poročila izdajateljev (SEOnet / spletne strani družb, strukturirani izkazi v data/raw/companies_raw.json prek Delničar.si)",
@@ -17,7 +17,7 @@
     "value": 2918.81,
     "totalReturnValue": 5975.27,
     "daxValue": 24802.78,
-    "change1YPct": 18.21,
+    "change1YPct": 19.16,
     "cagr10YPricePct": 15.06,
     "cagr10YTotalReturnPct": 20.67,
     "cagr10YDaxPct": 8.01,
@@ -265,9 +265,9 @@
         "ebitTtmIsEstimate": true
       },
       "current": {
-        "asOfDate": "2026-12-15",
+        "asOfDate": "2026-12-16",
         "price": 249.5,
-        "change1YPct": 29.61,
+        "change1YPct": 27.3,
         "marketCapM": 7623.76,
         "issuedMarketCapM": 8181.97,
         "effectiveMarketCapM": 7623.76,
@@ -1594,10 +1594,6 @@
       },
       "priceHistory1Y": [
         {
-          "date": "2025-12-16",
-          "close": 192.5
-        },
-        {
           "date": "2025-12-17",
           "close": 196.0
         },
@@ -2592,6 +2588,10 @@
         {
           "date": "2026-12-15",
           "close": 249.5
+        },
+        {
+          "date": "2026-12-16",
+          "close": 249.5
         }
       ]
     },
@@ -2749,9 +2749,9 @@
         "ebitTtmIsEstimate": true
       },
       "current": {
-        "asOfDate": "2026-12-15",
+        "asOfDate": "2026-12-16",
         "price": 202.0,
-        "change1YPct": 10.99,
+        "change1YPct": 10.68,
         "marketCapM": 4040.0,
         "issuedMarketCapM": 4040.0,
         "effectiveMarketCapM": 4040.0,
@@ -3760,7 +3760,7 @@
             "country": "Madžarska (BÉT)",
             "asOf": "2026-12-16",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 26.35,
+            "marketCapEurBn": 26.36,
             "pe": 8.3,
             "forwardPe": 11.03,
             "pb": 1.72,
@@ -4065,10 +4065,6 @@
         ]
       },
       "priceHistory1Y": [
-        {
-          "date": "2025-12-16",
-          "close": 182.0
-        },
         {
           "date": "2025-12-17",
           "close": 182.5
@@ -5064,6 +5060,10 @@
         {
           "date": "2026-12-15",
           "close": 202.0
+        },
+        {
+          "date": "2026-12-16",
+          "close": 202.0
         }
       ]
     },
@@ -5218,9 +5218,9 @@
         "ebitTtmIsEstimate": true
       },
       "current": {
-        "asOfDate": "2026-12-15",
+        "asOfDate": "2026-12-16",
         "price": 57.0,
-        "change1YPct": 14.0,
+        "change1YPct": 13.55,
         "marketCapM": 2344.12,
         "issuedMarketCapM": 2378.38,
         "effectiveMarketCapM": 2344.12,
@@ -6711,10 +6711,6 @@
       },
       "priceHistory1Y": [
         {
-          "date": "2025-12-16",
-          "close": 50.0
-        },
-        {
           "date": "2025-12-17",
           "close": 50.2
         },
@@ -7709,6 +7705,10 @@
         {
           "date": "2026-12-15",
           "close": 57.0
+        },
+        {
+          "date": "2026-12-16",
+          "close": 57.0
         }
       ]
     },
@@ -7865,9 +7865,9 @@
         "ebitTtmIsEstimate": false
       },
       "current": {
-        "asOfDate": "2026-12-15",
+        "asOfDate": "2026-12-16",
         "price": 69.4,
-        "change1YPct": 18.84,
+        "change1YPct": 19.66,
         "marketCapM": 1577.82,
         "issuedMarketCapM": 1577.82,
         "effectiveMarketCapM": 1577.82,
@@ -9296,10 +9296,6 @@
       },
       "priceHistory1Y": [
         {
-          "date": "2025-12-16",
-          "close": 58.4
-        },
-        {
           "date": "2025-12-17",
           "close": 58.0
         },
@@ -10294,6 +10290,10 @@
         {
           "date": "2026-12-15",
           "close": 69.4
+        },
+        {
+          "date": "2026-12-16",
+          "close": 69.4
         }
       ]
     },
@@ -10452,9 +10452,9 @@
         "ebitTtmIsEstimate": true
       },
       "current": {
-        "asOfDate": "2026-12-15",
+        "asOfDate": "2026-12-16",
         "price": 107.5,
-        "change1YPct": 52.48,
+        "change1YPct": 53.57,
         "marketCapM": 1505.0,
         "issuedMarketCapM": 1505.0,
         "effectiveMarketCapM": 1505.0,
@@ -11492,10 +11492,10 @@
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
             "marketCapEurBn": 3.12,
             "pe": 8.73,
-            "forwardPe": 8.07,
+            "forwardPe": 8.08,
             "pb": 0.48,
             "evEbitda": 52.85,
-            "ps": 14.4,
+            "ps": 14.41,
             "divYieldPct": 4.29,
             "roePct": 5.8,
             "ebitdaMarginPct": 30.56
@@ -11506,12 +11506,12 @@
             "country": "Hongkong (HKEX)",
             "asOf": "2026-12-16",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 9.11,
-            "pe": 11.41,
-            "forwardPe": 9.45,
+            "marketCapEurBn": 9.13,
+            "pe": 11.43,
+            "forwardPe": 9.47,
             "pb": 0.66,
             "evEbitda": 15.51,
-            "ps": 5.4,
+            "ps": 5.41,
             "divYieldPct": 4.21,
             "roePct": 6.2,
             "ebitdaMarginPct": 52.76
@@ -11522,12 +11522,12 @@
             "country": "Kitajska (SSE)",
             "asOf": "2026-12-16",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 137.82,
-            "pe": 8.97,
-            "forwardPe": 8.82,
+            "marketCapEurBn": 137.35,
+            "pe": 8.94,
+            "forwardPe": 8.79,
             "pb": 0.92,
             "evEbitda": 11.8,
-            "ps": 3.24,
+            "ps": 3.23,
             "divYieldPct": 3.28,
             "roePct": 10.6,
             "ebitdaMarginPct": 34.42
@@ -11544,8 +11544,8 @@
           "ebitdaMarginPct": 37.26
         },
         "peerMedian": {
-          "pe": 11.41,
-          "forwardPe": 9.45,
+          "pe": 11.43,
+          "forwardPe": 9.47,
           "pb": 1.38,
           "evEbitda": 11.64,
           "ps": 3.89,
@@ -11554,8 +11554,8 @@
           "ebitdaMarginPct": 38.3
         },
         "premiumVsPeerMedianPct": {
-          "pe": 48.6,
-          "forwardPe": 79.5,
+          "pe": 48.4,
+          "forwardPe": 79.1,
           "pb": 57.2,
           "evEbitda": -5.8,
           "ps": -4.9,
@@ -11574,11 +11574,11 @@
           "ebitdaMarginPct": -10.1
         },
         "impliedPrices": {
-          "byPeerMedianPe": 72.32,
+          "byPeerMedianPe": 72.45,
           "byPeerMedianPb": 68.36,
           "byPeerMedianEvEbitda": 114.17,
-          "blendedPeerFairValue": 84.95,
-          "blendedUpsidePct": -21.0,
+          "blendedPeerFairValue": 84.99,
+          "blendedUpsidePct": -20.9,
           "blendedMosPct": -26.5
         }
       },
@@ -11743,10 +11743,6 @@
         ]
       },
       "priceHistory1Y": [
-        {
-          "date": "2025-12-16",
-          "close": 70.5
-        },
         {
           "date": "2025-12-17",
           "close": 70.0
@@ -12742,6 +12738,10 @@
         {
           "date": "2026-12-15",
           "close": 107.5
+        },
+        {
+          "date": "2026-12-16",
+          "close": 107.5
         }
       ]
     },
@@ -12898,9 +12898,9 @@
         "ebitTtmIsEstimate": true
       },
       "current": {
-        "asOfDate": "2026-12-15",
+        "asOfDate": "2026-12-16",
         "price": 77.4,
-        "change1YPct": 17.27,
+        "change1YPct": 18.17,
         "marketCapM": 1199.52,
         "issuedMarketCapM": 1332.8,
         "effectiveMarketCapM": 1199.52,
@@ -14306,10 +14306,6 @@
       },
       "priceHistory1Y": [
         {
-          "date": "2025-12-16",
-          "close": 66.0
-        },
-        {
           "date": "2025-12-17",
           "close": 65.5
         },
@@ -15304,6 +15300,10 @@
         {
           "date": "2026-12-15",
           "close": 77.4
+        },
+        {
+          "date": "2026-12-16",
+          "close": 77.4
         }
       ]
     },
@@ -15458,9 +15458,9 @@
         "ebitTtmIsEstimate": true
       },
       "current": {
-        "asOfDate": "2026-12-15",
+        "asOfDate": "2026-12-16",
         "price": 141.0,
-        "change1YPct": 55.8,
+        "change1YPct": 56.67,
         "marketCapM": 917.27,
         "issuedMarketCapM": 921.5,
         "effectiveMarketCapM": 917.27,
@@ -16757,10 +16757,6 @@
       },
       "priceHistory1Y": [
         {
-          "date": "2025-12-16",
-          "close": 90.5
-        },
-        {
           "date": "2025-12-17",
           "close": 90.0
         },
@@ -17755,6 +17751,10 @@
         {
           "date": "2026-12-15",
           "close": 141.0
+        },
+        {
+          "date": "2026-12-16",
+          "close": 141.0
         }
       ]
     },
@@ -17909,9 +17909,9 @@
         "ebitTtmIsEstimate": true
       },
       "current": {
-        "asOfDate": "2026-12-15",
+        "asOfDate": "2026-12-16",
         "price": 60.0,
-        "change1YPct": 27.12,
+        "change1YPct": 23.97,
         "marketCapM": 493.08,
         "issuedMarketCapM": 501.41,
         "effectiveMarketCapM": 493.08,
@@ -18947,9 +18947,9 @@
             "country": "Hongkong (HKEX)",
             "asOf": "2026-12-16",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 4.73,
-            "pe": 6.79,
-            "forwardPe": 5.64,
+            "marketCapEurBn": 4.74,
+            "pe": 6.8,
+            "forwardPe": 5.65,
             "pb": 0.43,
             "evEbitda": 6.26,
             "ps": 0.14,
@@ -18991,8 +18991,8 @@
           }
         ],
         "peerAverage": {
-          "pe": 16.21,
-          "forwardPe": 18.69,
+          "pe": 16.22,
+          "forwardPe": 18.7,
           "pb": 3.37,
           "evEbitda": 18.56,
           "ps": 1.43,
@@ -19021,8 +19021,8 @@
           "ebitdaMarginPct": 14.5
         },
         "premiumVsPeerAvgPct": {
-          "pe": 66.7,
-          "forwardPe": 44.6,
+          "pe": 66.6,
+          "forwardPe": 44.5,
           "pb": 50.1,
           "evEbitda": -7.9,
           "ps": -53.1,
@@ -19134,10 +19134,6 @@
         ]
       },
       "priceHistory1Y": [
-        {
-          "date": "2025-12-16",
-          "close": 47.2
-        },
         {
           "date": "2025-12-17",
           "close": 48.4
@@ -20133,6 +20129,10 @@
         {
           "date": "2026-12-15",
           "close": 60.0
+        },
+        {
+          "date": "2026-12-16",
+          "close": 60.0
         }
       ]
     },
@@ -20287,9 +20287,9 @@
         "ebitTtmIsEstimate": true
       },
       "current": {
-        "asOfDate": "2026-12-15",
+        "asOfDate": "2026-12-16",
         "price": 25.7,
-        "change1YPct": -19.69,
+        "change1YPct": -19.18,
         "marketCapM": 199.94,
         "issuedMarketCapM": 207.65,
         "effectiveMarketCapM": 199.94,
@@ -21311,7 +21311,7 @@
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
             "marketCapEurBn": 1.49,
             "pe": null,
-            "forwardPe": 6.16,
+            "forwardPe": 6.19,
             "pb": 10.31,
             "evEbitda": 10.23,
             "ps": 0.27,
@@ -21402,7 +21402,7 @@
         ],
         "peerAverage": {
           "pe": 61.69,
-          "forwardPe": 18.93,
+          "forwardPe": 18.94,
           "pb": 2.12,
           "evEbitda": 10.49,
           "ps": 0.4,
@@ -21612,10 +21612,6 @@
         ]
       },
       "priceHistory1Y": [
-        {
-          "date": "2025-12-16",
-          "close": 32.0
-        },
         {
           "date": "2025-12-17",
           "close": 31.8
@@ -22611,6 +22607,10 @@
         {
           "date": "2026-12-15",
           "close": 25.7
+        },
+        {
+          "date": "2026-12-16",
+          "close": 25.7
         }
       ]
     },
@@ -22768,7 +22768,7 @@
         "ebitTtmIsEstimate": false
       },
       "current": {
-        "asOfDate": "2026-12-15",
+        "asOfDate": "2026-12-16",
         "price": 1.24,
         "change1YPct": -84.5,
         "marketCapM": 91.14,
@@ -24848,6 +24848,10 @@
         },
         {
           "date": "2026-12-15",
+          "close": 1.24
+        },
+        {
+          "date": "2026-12-16",
           "close": 1.24
         }
       ]
