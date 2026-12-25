@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-25T20:13:53Z",
+  "generatedAt": "2026-12-25T21:23:46Z",
   "lastCheckedAt": "25. 12. 2026",
-  "lastCheckedAtIso": "2026-12-25T20:13:53Z",
+  "lastCheckedAtIso": "2026-12-25T21:23:46Z",
   "asOfDate": "23. 12. 2026",
   "marketDate": "2026-12-23",
   "exchange": "Ljubljanska borza (LJSE)",
@@ -1305,7 +1305,7 @@
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
             "marketCapEurBn": 44.46,
             "pe": 92.8,
-            "forwardPe": 13.08,
+            "forwardPe": 13.06,
             "pb": 5.97,
             "evEbitda": 13.75,
             "ps": 2.77,
@@ -1390,7 +1390,7 @@
         },
         "peerMedian": {
           "pe": 21.82,
-          "forwardPe": 13.5,
+          "forwardPe": 13.49,
           "pb": 3.89,
           "evEbitda": 14.39,
           "ps": 3.12,
@@ -1400,7 +1400,7 @@
         },
         "premiumVsPeerMedianPct": {
           "pe": -19.1,
-          "forwardPe": 30.8,
+          "forwardPe": 30.9,
           "pb": -21.1,
           "evEbitda": -15.2,
           "ps": 13.1,
@@ -3809,7 +3809,7 @@
             "asOf": "2026-12-25",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
             "marketCapEurBn": 122.51,
-            "pe": 10.75,
+            "pe": 10.87,
             "forwardPe": 9.14,
             "pb": 1.65,
             "evEbitda": null,
@@ -3841,7 +3841,7 @@
             "asOf": "2026-12-25",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
             "marketCapEurBn": 13.82,
-            "pe": 10.02,
+            "pe": 9.8,
             "forwardPe": 10.0,
             "pb": 1.82,
             "evEbitda": null,
@@ -3857,7 +3857,7 @@
             "asOf": "2026-12-25",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
             "marketCapEurBn": 188.38,
-            "pe": 5.31,
+            "pe": 5.23,
             "forwardPe": 12.09,
             "pb": 1.54,
             "evEbitda": null,
@@ -3868,7 +3868,7 @@
           }
         ],
         "peerAverage": {
-          "pe": 9.61,
+          "pe": 9.59,
           "forwardPe": 10.37,
           "pb": 1.69,
           "evEbitda": null,
@@ -3878,7 +3878,7 @@
           "ebitdaMarginPct": null
         },
         "peerMedian": {
-          "pe": 10.18,
+          "pe": 10.07,
           "forwardPe": 9.91,
           "pb": 1.71,
           "evEbitda": null,
@@ -3888,7 +3888,7 @@
           "ebitdaMarginPct": null
         },
         "premiumVsPeerMedianPct": {
-          "pe": -24.0,
+          "pe": -23.1,
           "forwardPe": -21.9,
           "pb": -38.6,
           "evEbitda": null,
@@ -3898,7 +3898,7 @@
           "ebitdaMarginPct": null
         },
         "premiumVsPeerAvgPct": {
-          "pe": -19.5,
+          "pe": -19.3,
           "forwardPe": -25.4,
           "pb": -37.9,
           "evEbitda": null,
@@ -3908,11 +3908,11 @@
           "ebitdaMarginPct": null
         },
         "impliedPrices": {
-          "byPeerMedianPe": 266.99,
+          "byPeerMedianPe": 264.11,
           "byPeerMedianPb": 330.6,
-          "blendedPeerFairValue": 298.8,
-          "blendedUpsidePct": 47.2,
-          "blendedMosPct": 32.1
+          "blendedPeerFairValue": 297.36,
+          "blendedUpsidePct": 46.5,
+          "blendedMosPct": 31.7
         }
       },
       "ivHistory": [
@@ -6211,7 +6211,7 @@
             "asOf": "2026-12-25",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
             "marketCapEurBn": 10.54,
-            "pe": 6.66,
+            "pe": 9.0,
             "forwardPe": 8.56,
             "pb": 0.7,
             "evEbitda": 2.72,
@@ -6242,7 +6242,7 @@
             "country": "Avstrija (WBAG)",
             "asOf": "2026-12-25",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 22.66,
+            "marketCapEurBn": 22.67,
             "pe": 10.88,
             "forwardPe": 7.6,
             "pb": 1.4,
@@ -6276,7 +6276,7 @@
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
             "marketCapEurBn": 5.06,
             "pe": 3.04,
-            "forwardPe": 5.25,
+            "forwardPe": 6.03,
             "pb": 1.21,
             "evEbitda": 2.72,
             "ps": 0.33,
@@ -6307,8 +6307,8 @@
             "asOf": "2026-12-25",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
             "marketCapEurBn": 29.1,
-            "pe": 4.97,
-            "forwardPe": 5.59,
+            "pe": 4.96,
+            "forwardPe": 5.57,
             "pb": 1.21,
             "evEbitda": 3.42,
             "ps": 0.48,
@@ -6334,8 +6334,8 @@
           }
         ],
         "peerAverage": {
-          "pe": 8.84,
-          "forwardPe": 8.5,
+          "pe": 9.13,
+          "forwardPe": 8.59,
           "pb": 1.47,
           "evEbitda": 4.06,
           "ps": 0.67,
@@ -6344,7 +6344,7 @@
           "ebitdaMarginPct": 17.14
         },
         "peerMedian": {
-          "pe": 6.29,
+          "pe": 7.46,
           "forwardPe": 7.75,
           "pb": 1.21,
           "evEbitda": 3.19,
@@ -6354,7 +6354,7 @@
           "ebitdaMarginPct": 17.08
         },
         "premiumVsPeerMedianPct": {
-          "pe": 164.7,
+          "pe": 123.2,
           "forwardPe": 114.8,
           "pb": 87.6,
           "evEbitda": 199.7,
@@ -6364,8 +6364,8 @@
           "ebitdaMarginPct": -74.6
         },
         "premiumVsPeerAvgPct": {
-          "pe": 88.3,
-          "forwardPe": 95.9,
+          "pe": 82.4,
+          "forwardPe": 93.8,
           "pb": 54.4,
           "evEbitda": 135.5,
           "ps": -47.8,
@@ -6374,12 +6374,12 @@
           "ebitdaMarginPct": -74.7
         },
         "impliedPrices": {
-          "byPeerMedianPe": 22.14,
+          "byPeerMedianPe": 26.26,
           "byPeerMedianPb": 31.24,
           "byPeerMedianEvEbitda": 19.55,
-          "blendedPeerFairValue": 24.31,
-          "blendedUpsidePct": -58.5,
-          "blendedMosPct": -141.1
+          "blendedPeerFairValue": 25.68,
+          "blendedUpsidePct": -56.2,
+          "blendedMosPct": -128.2
         }
       },
       "ivHistory": [
@@ -8895,7 +8895,7 @@
             "marketCapEurBn": 6.88,
             "pe": 15.34,
             "forwardPe": 13.63,
-            "pb": 2.24,
+            "pb": 2.1,
             "evEbitda": null,
             "ps": 0.85,
             "divYieldPct": 3.9,
@@ -8986,7 +8986,7 @@
         "peerAverage": {
           "pe": 12.56,
           "forwardPe": 11.91,
-          "pb": 1.88,
+          "pb": 1.86,
           "evEbitda": null,
           "ps": 1.13,
           "divYieldPct": 4.3,
@@ -9016,7 +9016,7 @@
         "premiumVsPeerAvgPct": {
           "pe": -6.1,
           "forwardPe": -1.0,
-          "pb": -21.8,
+          "pb": -21.0,
           "evEbitda": null,
           "ps": -13.3,
           "divYieldPct": -2.1,
@@ -11491,7 +11491,7 @@
             "asOf": "2026-12-25",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
             "marketCapEurBn": 3.43,
-            "pe": 9.42,
+            "pe": 9.68,
             "forwardPe": 8.83,
             "pb": 0.52,
             "evEbitda": 56.6,
@@ -11534,7 +11534,7 @@
           }
         ],
         "peerAverage": {
-          "pe": 11.52,
+          "pe": 11.57,
           "forwardPe": 13.65,
           "pb": 1.41,
           "evEbitda": 18.75,
@@ -11564,7 +11564,7 @@
           "ebitdaMarginPct": -12.6
         },
         "premiumVsPeerAvgPct": {
-          "pe": 50.6,
+          "pe": 50.0,
           "forwardPe": 27.1,
           "pb": 57.4,
           "evEbitda": -40.2,
@@ -13907,8 +13907,8 @@
             "asOf": "2026-12-25",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
             "marketCapEurBn": 74.96,
-            "pe": 11.18,
-            "forwardPe": 11.38,
+            "pe": 10.97,
+            "forwardPe": 11.49,
             "pb": 2.25,
             "evEbitda": null,
             "ps": 1.18,
@@ -13973,7 +13973,7 @@
             "marketCapEurBn": 6.88,
             "pe": 15.34,
             "forwardPe": 13.63,
-            "pb": 2.24,
+            "pb": 2.1,
             "evEbitda": null,
             "ps": 0.85,
             "divYieldPct": 3.9,
@@ -14014,9 +14014,9 @@
           }
         ],
         "peerAverage": {
-          "pe": 11.06,
-          "forwardPe": 11.03,
-          "pb": 1.94,
+          "pe": 11.04,
+          "forwardPe": 11.05,
+          "pb": 1.92,
           "evEbitda": null,
           "ps": 0.91,
           "divYieldPct": 4.39,
@@ -14024,9 +14024,9 @@
           "ebitdaMarginPct": 15.79
         },
         "peerMedian": {
-          "pe": 11.0,
-          "forwardPe": 11.06,
-          "pb": 1.92,
+          "pe": 10.89,
+          "forwardPe": 11.12,
+          "pb": 1.87,
           "evEbitda": null,
           "ps": 0.9,
           "divYieldPct": 4.21,
@@ -14034,9 +14034,9 @@
           "ebitdaMarginPct": 13.02
         },
         "premiumVsPeerMedianPct": {
-          "pe": -9.5,
-          "forwardPe": -9.9,
-          "pb": -18.2,
+          "pe": -8.5,
+          "forwardPe": -10.4,
+          "pb": -16.0,
           "evEbitda": null,
           "ps": 43.3,
           "divYieldPct": -17.8,
@@ -14044,9 +14044,9 @@
           "ebitdaMarginPct": null
         },
         "premiumVsPeerAvgPct": {
-          "pe": -9.9,
-          "forwardPe": -9.7,
-          "pb": -19.1,
+          "pe": -9.8,
+          "forwardPe": -9.9,
+          "pb": -18.2,
           "evEbitda": null,
           "ps": 41.8,
           "divYieldPct": -21.2,
@@ -14054,11 +14054,11 @@
           "ebitdaMarginPct": null
         },
         "impliedPrices": {
-          "byPeerMedianPe": 87.69,
-          "byPeerMedianPb": 97.1,
-          "blendedPeerFairValue": 92.39,
-          "blendedUpsidePct": 16.4,
-          "blendedMosPct": 14.1
+          "byPeerMedianPe": 86.81,
+          "byPeerMedianPb": 94.57,
+          "blendedPeerFairValue": 90.69,
+          "blendedUpsidePct": 14.2,
+          "blendedMosPct": 12.4
         }
       },
       "ivHistory": [
@@ -16452,7 +16452,7 @@
             "asOf": "2026-12-25",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
             "marketCapEurBn": 6.04,
-            "pe": 9.19,
+            "pe": 9.38,
             "forwardPe": 8.37,
             "pb": 1.08,
             "evEbitda": 4.5,
@@ -16501,7 +16501,7 @@
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
             "marketCapEurBn": 18.25,
             "pe": 21.99,
-            "forwardPe": 18.01,
+            "forwardPe": 18.16,
             "pb": 5.64,
             "evEbitda": 10.45,
             "ps": 3.1,
@@ -16517,7 +16517,7 @@
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
             "marketCapEurBn": 45.75,
             "pe": 4.25,
-            "forwardPe": 15.58,
+            "forwardPe": 15.39,
             "pb": 1.44,
             "evEbitda": 7.81,
             "ps": 1.1,
@@ -16548,7 +16548,7 @@
             "asOf": "2026-12-25",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
             "marketCapEurBn": 5.85,
-            "pe": 17.95,
+            "pe": 17.78,
             "forwardPe": 14.75,
             "pb": 4.4,
             "evEbitda": 10.41,
@@ -16575,8 +16575,8 @@
           }
         ],
         "peerAverage": {
-          "pe": 17.5,
-          "forwardPe": 15.99,
+          "pe": 17.51,
+          "forwardPe": 15.98,
           "pb": 2.62,
           "evEbitda": 8.28,
           "ps": 1.71,
@@ -16585,8 +16585,8 @@
           "ebitdaMarginPct": 30.64
         },
         "peerMedian": {
-          "pe": 16.81,
-          "forwardPe": 15.16,
+          "pe": 16.73,
+          "forwardPe": 15.07,
           "pb": 2.02,
           "evEbitda": 8.64,
           "ps": 1.46,
@@ -16595,8 +16595,8 @@
           "ebitdaMarginPct": 30.6
         },
         "premiumVsPeerMedianPct": {
-          "pe": -19.5,
-          "forwardPe": -10.7,
+          "pe": -19.1,
+          "forwardPe": -10.2,
           "pb": -37.6,
           "evEbitda": -46.3,
           "ps": -17.1,
@@ -16605,7 +16605,7 @@
           "ebitdaMarginPct": 15.5
         },
         "premiumVsPeerAvgPct": {
-          "pe": -22.6,
+          "pe": -22.7,
           "forwardPe": -15.3,
           "pb": -51.9,
           "evEbitda": -44.0,
@@ -16615,12 +16615,12 @@
           "ebitdaMarginPct": 15.3
         },
         "impliedPrices": {
-          "byPeerMedianPe": 176.29,
+          "byPeerMedianPe": 175.45,
           "byPeerMedianPb": 227.65,
           "byPeerMedianEvEbitda": 264.41,
-          "blendedPeerFairValue": 222.78,
-          "blendedUpsidePct": 56.9,
-          "blendedMosPct": 36.3
+          "blendedPeerFairValue": 222.5,
+          "blendedUpsidePct": 56.7,
+          "blendedMosPct": 36.2
         }
       },
       "ivHistory": [
@@ -18917,7 +18917,7 @@
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
             "marketCapEurBn": 4.68,
             "pe": 26.81,
-            "forwardPe": 20.44,
+            "forwardPe": 20.37,
             "pb": 3.06,
             "evEbitda": 21.09,
             "ps": 1.01,
@@ -18931,7 +18931,7 @@
             "country": "Nemčija (XETRA)",
             "asOf": "2026-12-25",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 1.27,
+            "marketCapEurBn": 1.28,
             "pe": null,
             "forwardPe": 46.94,
             "pb": 2.77,
@@ -18992,7 +18992,7 @@
         ],
         "peerAverage": {
           "pe": 16.41,
-          "forwardPe": 19.07,
+          "forwardPe": 19.05,
           "pb": 3.41,
           "evEbitda": 18.86,
           "ps": 1.45,
@@ -19002,7 +19002,7 @@
         },
         "peerMedian": {
           "pe": 18.9,
-          "forwardPe": 17.47,
+          "forwardPe": 17.44,
           "pb": 2.9,
           "evEbitda": 14.37,
           "ps": 0.32,
@@ -19012,7 +19012,7 @@
         },
         "premiumVsPeerMedianPct": {
           "pe": 44.2,
-          "forwardPe": 56.0,
+          "forwardPe": 56.2,
           "pb": 76.2,
           "evEbitda": 19.8,
           "ps": 109.4,
@@ -19022,7 +19022,7 @@
         },
         "premiumVsPeerAvgPct": {
           "pe": 66.1,
-          "forwardPe": 42.9,
+          "forwardPe": 43.0,
           "pb": 49.9,
           "evEbitda": -8.7,
           "ps": -53.8,
@@ -21359,7 +21359,7 @@
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
             "marketCapEurBn": 4.21,
             "pe": 100.09,
-            "forwardPe": 11.48,
+            "forwardPe": 11.34,
             "pb": 0.68,
             "evEbitda": 6.15,
             "ps": 0.46,
@@ -21375,7 +21375,7 @@
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
             "marketCapEurBn": 8.72,
             "pe": 50.57,
-            "forwardPe": 12.62,
+            "forwardPe": 12.64,
             "pb": 1.12,
             "evEbitda": 7.85,
             "ps": 0.6,
@@ -21389,12 +21389,12 @@
             "country": "Nemčija (XETRA)",
             "asOf": "2026-12-25",
             "source": "yfinance (Yahoo Finance API · zajeto 22. 11. 2026)",
-            "marketCapEurBn": 44.35,
+            "marketCapEurBn": 43.18,
             "pe": 22.29,
             "forwardPe": 15.79,
             "pb": 1.18,
             "evEbitda": 10.02,
-            "ps": 0.7,
+            "ps": 0.68,
             "divYieldPct": 4.56,
             "roePct": 6.1,
             "ebitdaMarginPct": 9.84
@@ -21402,10 +21402,10 @@
         ],
         "peerAverage": {
           "pe": 62.6,
-          "forwardPe": 20.71,
+          "forwardPe": 20.69,
           "pb": 2.2,
           "evEbitda": 10.68,
-          "ps": 0.42,
+          "ps": 0.41,
           "divYieldPct": 6.37,
           "roePct": 3.2,
           "ebitdaMarginPct": 8.67
@@ -21435,7 +21435,7 @@
           "forwardPe": -42.7,
           "pb": -57.7,
           "evEbitda": -43.7,
-          "ps": 147.6,
+          "ps": 153.7,
           "divYieldPct": 7.8,
           "roePct": 144.4,
           "ebitdaMarginPct": 85.4
@@ -23814,7 +23814,7 @@
             "marketCapEurBn": 6.88,
             "pe": 15.34,
             "forwardPe": 13.63,
-            "pb": 2.24,
+            "pb": 2.1,
             "evEbitda": 15.19,
             "ps": 0.85,
             "divYieldPct": 3.9,
@@ -23905,7 +23905,7 @@
         "peerAverage": {
           "pe": 12.56,
           "forwardPe": 11.91,
-          "pb": 1.88,
+          "pb": 1.86,
           "evEbitda": 8.46,
           "ps": 1.13,
           "divYieldPct": 4.3,
@@ -23935,7 +23935,7 @@
         "premiumVsPeerAvgPct": {
           "pe": null,
           "forwardPe": null,
-          "pb": -32.4,
+          "pb": -31.7,
           "evEbitda": null,
           "ps": 156.6,
           "divYieldPct": -100.0,
