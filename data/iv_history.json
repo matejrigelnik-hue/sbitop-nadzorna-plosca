@@ -1,51 +1,5 @@
 [
   {
-    "timestamp": "2026-12-09T01:00:19Z",
-    "marketDate": "2026-12-08",
-    "companies": {
-      "KRKG": {
-        "price": 251.0,
-        "baseCashFlowM": 313.97
-      },
-      "NLBR": {
-        "price": 212.0,
-        "baseCashFlowM": 524.79
-      },
-      "PETG": {
-        "price": 53.8,
-        "baseCashFlowM": 105.43
-      },
-      "ZVTG": {
-        "price": 68.0,
-        "baseCashFlowM": 137.21
-      },
-      "LKPG": {
-        "price": 108.0,
-        "baseCashFlowM": 28.94
-      },
-      "POSR": {
-        "price": 76.8,
-        "baseCashFlowM": 123.55
-      },
-      "TLSG": {
-        "price": 142.0,
-        "baseCashFlowM": 58.57
-      },
-      "SALR": {
-        "price": 61.0,
-        "baseCashFlowM": 12.59
-      },
-      "CICG": {
-        "price": 27.0,
-        "baseCashFlowM": 10.48
-      },
-      "VZZR": {
-        "price": 1.27,
-        "baseCashFlowM": -1.17
-      }
-    }
-  },
-  {
     "timestamp": "2026-12-09T01:57:42Z",
     "marketDate": "2026-12-08",
     "companies": {
@@ -1375,6 +1329,52 @@
       },
       "VZZR": {
         "price": 1.21,
+        "baseCashFlowM": -1.17
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-29T21:37:03Z",
+    "marketDate": "2026-12-29",
+    "companies": {
+      "KRKG": {
+        "price": 255.0,
+        "baseCashFlowM": 313.97
+      },
+      "NLBR": {
+        "price": 212.0,
+        "baseCashFlowM": 524.79
+      },
+      "PETG": {
+        "price": 58.4,
+        "baseCashFlowM": 105.43
+      },
+      "ZVTG": {
+        "price": 71.6,
+        "baseCashFlowM": 137.21
+      },
+      "LKPG": {
+        "price": 114.0,
+        "baseCashFlowM": 28.94
+      },
+      "POSR": {
+        "price": 80.6,
+        "baseCashFlowM": 123.55
+      },
+      "TLSG": {
+        "price": 141.0,
+        "baseCashFlowM": 58.57
+      },
+      "SALR": {
+        "price": 60.5,
+        "baseCashFlowM": 12.59
+      },
+      "CICG": {
+        "price": 26.1,
+        "baseCashFlowM": 10.48
+      },
+      "VZZR": {
+        "price": 1.24,
         "baseCashFlowM": -1.17
       }
     }
