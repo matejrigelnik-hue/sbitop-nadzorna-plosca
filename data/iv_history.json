@@ -1,51 +1,5 @@
 [
   {
-    "timestamp": "2026-12-12T07:17:22Z",
-    "marketDate": "2026-12-11",
-    "companies": {
-      "KRKG": {
-        "price": 249.0,
-        "baseCashFlowM": 313.97
-      },
-      "NLBR": {
-        "price": 205.0,
-        "baseCashFlowM": 524.79
-      },
-      "PETG": {
-        "price": 57.2,
-        "baseCashFlowM": 105.43
-      },
-      "ZVTG": {
-        "price": 69.0,
-        "baseCashFlowM": 137.21
-      },
-      "LKPG": {
-        "price": 107.5,
-        "baseCashFlowM": 28.94
-      },
-      "POSR": {
-        "price": 76.8,
-        "baseCashFlowM": 123.55
-      },
-      "TLSG": {
-        "price": 140.0,
-        "baseCashFlowM": 58.57
-      },
-      "SALR": {
-        "price": 59.0,
-        "baseCashFlowM": 12.59
-      },
-      "CICG": {
-        "price": 26.7,
-        "baseCashFlowM": 10.48
-      },
-      "VZZR": {
-        "price": 1.26,
-        "baseCashFlowM": -1.17
-      }
-    }
-  },
-  {
     "timestamp": "2026-12-12T08:17:47Z",
     "marketDate": "2026-12-11",
     "companies": {
@@ -1335,6 +1289,52 @@
   },
   {
     "timestamp": "2026-12-31T21:58:48Z",
+    "marketDate": "2026-12-30",
+    "companies": {
+      "KRKG": {
+        "price": 258.0,
+        "baseCashFlowM": 313.97
+      },
+      "NLBR": {
+        "price": 213.0,
+        "baseCashFlowM": 524.79
+      },
+      "PETG": {
+        "price": 61.0,
+        "baseCashFlowM": 105.43
+      },
+      "ZVTG": {
+        "price": 71.4,
+        "baseCashFlowM": 137.21
+      },
+      "LKPG": {
+        "price": 113.0,
+        "baseCashFlowM": 28.94
+      },
+      "POSR": {
+        "price": 80.0,
+        "baseCashFlowM": 123.55
+      },
+      "TLSG": {
+        "price": 142.0,
+        "baseCashFlowM": 58.57
+      },
+      "SALR": {
+        "price": 60.5,
+        "baseCashFlowM": 12.59
+      },
+      "CICG": {
+        "price": 26.3,
+        "baseCashFlowM": 10.48
+      },
+      "VZZR": {
+        "price": 1.21,
+        "baseCashFlowM": -1.17
+      }
+    }
+  },
+  {
+    "timestamp": "2027-01-01T21:29:34Z",
     "marketDate": "2026-12-30",
     "companies": {
       "KRKG": {
